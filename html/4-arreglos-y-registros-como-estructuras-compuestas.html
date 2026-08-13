@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page-msqpixlq-hqnuyz7fj">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.3">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="license" type="text/html" href="https://creativecommons.org/licenses/by/4.0/">
+<title>4. Arreglos y registros como estructuras compuestas | 2. Estructuras de Datos Simples y Compuestas</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script>window.exeXapi={"odeId":"","packageTitle":"2. Estructuras de Datos Simples y Compuestas","language":"es"};</script><script src="../libs/xapi/exe_xapi.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><link rel="stylesheet" href="../theme/style.css">
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#page-msqpixlq-hqnuyz7fj" id="skipNav">Skip to content</a> <nav id="siteNav">
+<ul>
+<li> <a href="../index.html" class="main-node no-ch">Inicio</a>
+</li>
+<li> <a href="../html/1-conceptos-basicos-de-datos-y-estructuras-de-dato.html" class="no-ch">1. Conceptos básicos de datos y estructuras de datos</a>
+</li>
+<li> <a href="../html/2-estructuras-de-datos-simples.html" class="no-ch">2. Estructuras de datos simples</a>
+</li>
+<li> <a href="../html/3-introduccion-a-las-estructuras-de-datos-compuest.html" class="no-ch">3. Introducción a las estructuras de datos compuestas</a>
+</li>
+<li class="active"> <a href="../html/4-arreglos-y-registros-como-estructuras-compuestas.html" class="active no-ch">4. Arreglos y registros como estructuras compuestas</a>
+</li>
+<li> <a href="../html/5-seleccion-y-aplicacion-de-estructuras-simples-y-.html" class="no-ch">5.	Selección y aplicación de estructuras simples y compuestas</a>
+</li>
+<li> <a href="../html/repasando-estructuras-de-datos-simples-y-compuesta.html" class="no-ch">Repasando: Estructuras de Datos Simples y Compuestas</a>
+</li>
+</ul>
+</nav><main id="page-msqpixlq-hqnuyz7fj" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">2. Estructuras de Datos Simples y Compuestas</p></div>
+<div class="page-header"><h1 class="page-title">4. Arreglos y registros como estructuras compuestas</h1></div>
+</header><div id="page-content-page-msqpixlq-hqnuyz7fj" class="page-content">
+<article id="block-msqql3o9-l2vm5e4j5" class="box">
+<header class="box-head no-icon">
+<h1 class="box-title">Contenido</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1786578290645-ov0tbe0nc" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1786578290645-ov0tbe0nc&quot;}">
+<div class="exe-text-template">
+    <div style="font-family: Arial, Helvetica, sans-serif; color: #1f2937; line-height: 1.65; max-width: 1200px; margin: 0 auto;"><!-- ENCABEZADO PRINCIPAL -->
+<div style="background: #3B82F6; color: #ffffff; padding: 26px 30px; border-radius: 10px; margin-bottom: 24px;">
+<div style="display: inline-block; background: #FBBF24; color: #1f2937; padding: 5px 12px; border-radius: 20px; font-size: 14px; font-weight: bold; margin-bottom: 12px;">Estructuras de datos simples y compuestas</div>
+<h2 style="margin: 0 0 10px 0; color: #ffffff; font-size: 29px; font-weight: 600;">Arreglos y registros como estructuras compuestas</h2>
+<p style="margin: 0; color: #ffffff; font-size: 17px;">Comprender cómo los arreglos organizan conjuntos de valores mediante posiciones y cómo los registros permiten representar diferentes características relacionadas con una misma entidad.</p>
+</div>
+<!-- INTRODUCCIÓN -->
+<div style="background: #F9F9FB; border: 1px solid #E5E7EB; border-left: 6px solid #10B981; padding: 20px 24px; border-radius: 8px; margin-bottom: 30px;">
+<h3 style="color: #1f2937; margin: 0 0 12px 0; font-size: 22px;">Introducción</h3>
+<p style="margin: 0 0 12px 0;">Dentro de las estructuras de datos compuestas existen diferentes formas de organizar varios elementos. Dos de las más importantes en una etapa introductoria son los <strong>arreglos</strong> y los <strong>registros</strong>.</p>
+<p style="margin: 0 0 12px 0;">Los arreglos permiten organizar múltiples elementos, generalmente del mismo tipo, mediante posiciones. Los registros, por otra parte, permiten reunir diferentes datos relacionados con una misma entidad.</p>
+<p style="margin: 0;">Comprender ambas estructuras facilita identificar cuándo conviene trabajar con una colección de valores similares y cuándo es necesario representar un objeto, persona, producto o elemento mediante diferentes características.</p>
+</div>
+<!-- 4.1 CONCEPTO DE ARREGLO -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">4.1 Concepto de arreglo</h3>
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; border-left: 6px solid #3B82F6; padding: 22px 26px; border-radius: 9px; margin-bottom: 22px;">
+<p style="margin: 0; font-size: 18px;">Un <strong>arreglo</strong> es una estructura de datos compuesta que permite almacenar un conjunto de elementos, generalmente del mismo tipo, bajo una misma organización.</p>
+</div>
+<p>Cada elemento ocupa una posición dentro de la estructura. Esto permite trabajar con varios datos relacionados sin administrarlos de forma completamente independiente.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 18px; margin: 22px 0;">
+<div style="flex: 1 1 300px; background: #EFF6FF; border: 1px solid #BFDBFE; padding: 22px; border-radius: 9px;">
+<h4 style="color: #1d4ed8; margin: 0 0 12px 0;">Calificaciones</h4>
+<p style="margin: 0; font-size: 18px;">8.5, 9.0, 7.8, 8.9, 9.2</p>
+</div>
+<div style="flex: 1 1 300px; background: #ECFDF5; border: 1px solid #A7F3D0; padding: 22px; border-radius: 9px;">
+<h4 style="color: #047857; margin: 0 0 12px 0;">Edades</h4>
+<p style="margin: 0; font-size: 18px;">18, 20, 19, 22, 21</p>
+</div>
+</div>
+<div style="background: #1F2937; color: #ffffff; padding: 20px 24px; border-radius: 9px;">
+<h4 style="color: #fbbf24; margin: 0 0 12px 0;">Los arreglos pueden almacenar</h4>
+<div style="display: flex; flex-wrap: wrap; gap: 10px;"><span style="background: #374151; padding: 7px 13px; border-radius: 20px;">Calificaciones</span> <span style="background: #374151; padding: 7px 13px; border-radius: 20px;">Edades</span> <span style="background: #374151; padding: 7px 13px; border-radius: 20px;">Temperaturas</span> <span style="background: #374151; padding: 7px 13px; border-radius: 20px;">Nombres</span> <span style="background: #374151; padding: 7px 13px; border-radius: 20px;">Cantidades</span> <span style="background: #374151; padding: 7px 13px; border-radius: 20px;">Precios</span> <span style="background: #374151; padding: 7px 13px; border-radius: 20px;">Códigos</span> <span style="background: #374151; padding: 7px 13px; border-radius: 20px;">Mediciones</span></div>
+</div>
+</section>
+<!-- 4.2 ELEMENTOS E ÍNDICES -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">4.2 Elementos e índices</h3>
+<p>Cada valor almacenado dentro de un arreglo se denomina <strong>elemento</strong>. Para identificar su ubicación se utiliza un <strong>índice</strong>.</p>
+<div style="background: #F9F9FB; border: 1px solid #E5E7EB; padding: 22px 24px; border-radius: 9px; margin: 22px 0;">
+<h4 style="color: #3b82f6; margin: 0 0 14px 0;">Ejemplo de arreglo</h4>
+<div style="overflow-x: auto;">
+<table style="width: 100%; border-collapse: collapse; min-width: 500px;">
+<thead>
+<tr style="background: #3B82F6; color: #ffffff;">
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: center;">Índice</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: center;">0</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: center;">1</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: center;">2</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: center;">3</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: center;">4</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600; text-align: center;">Elemento</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">15</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">20</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">25</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">30</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">35</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 18px;">
+<div style="flex: 1 1 300px; background: #EFF6FF; border: 1px solid #BFDBFE; padding: 20px; border-radius: 9px;">
+<h4 style="color: #1d4ed8; margin: 0 0 12px 0;">Elemento</h4>
+<p style="margin: 0;">Es el valor almacenado dentro de una posición del arreglo.</p>
+</div>
+<div style="flex: 1 1 300px; background: #ECFDF5; border: 1px solid #A7F3D0; padding: 20px; border-radius: 9px;">
+<h4 style="color: #047857; margin: 0 0 12px 0;">Índice</h4>
+<p style="margin: 0;">Es la referencia utilizada para identificar la posición de un elemento.</p>
+</div>
+</div>
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; border-left: 5px solid #FBBF24; padding: 18px 22px; border-radius: 8px; margin-top: 22px;">
+<p style="margin: 0;">En muchos lenguajes de programación, el primer elemento de un arreglo se encuentra en el <strong>índice 0</strong>. Por tanto, la primera posición cotidiana y el primer índice no necesariamente utilizan el mismo número.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin-top: 20px;">
+<div style="background: #EFF6FF; padding: 17px; border-radius: 8px;"><strong style="color: #1d4ed8;">Primer elemento</strong>
+<p style="margin: 6px 0 0 0;">Índice 0</p>
+</div>
+<div style="background: #ECFDF5; padding: 17px; border-radius: 8px;"><strong style="color: #047857;">Segundo elemento</strong>
+<p style="margin: 6px 0 0 0;">Índice 1</p>
+</div>
+<div style="background: #FFFBEB; padding: 17px; border-radius: 8px;"><strong style="color: #92400e;">Tercer elemento</strong>
+<p style="margin: 6px 0 0 0;">Índice 2</p>
+</div>
+</div>
+</section>
+<!-- 4.3 ORGANIZACIÓN -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">4.3 Organización de un arreglo</h3>
+<p>Un arreglo puede visualizarse como una secuencia de espacios donde cada posición almacena un valor.</p>
+<div style="overflow-x: auto; margin: 22px 0;">
+<table style="width: 100%; border-collapse: collapse; min-width: 650px;">
+<thead>
+<tr style="background: #3B82F6; color: #ffffff;">
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: center;">Índice</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: center;">0</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: center;">1</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: center;">2</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: center;">3</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: center;">4</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600; text-align: center;">Calificación</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">8.5</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">9.0</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">7.8</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">8.9</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">9.2</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h4 style="color: #1f2937; margin: 22px 0 14px 0; font-size: 20px;">Operaciones posibles</h4>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px;">
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 18px; border-radius: 8px;"><strong style="color: #1d4ed8;">Consultar</strong>
+<p style="margin: 8px 0 0 0;">Obtener un elemento determinado.</p>
+</div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 18px; border-radius: 8px;"><strong style="color: #047857;">Modificar</strong>
+<p style="margin: 8px 0 0 0;">Cambiar un valor almacenado.</p>
+</div>
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; padding: 18px; border-radius: 8px;"><strong style="color: #92400e;">Buscar</strong>
+<p style="margin: 8px 0 0 0;">Localizar un valor específico.</p>
+</div>
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 18px; border-radius: 8px;"><strong style="color: #1d4ed8;">Recorrer</strong>
+<p style="margin: 8px 0 0 0;">Visitar los elementos almacenados.</p>
+</div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 18px; border-radius: 8px;"><strong style="color: #047857;">Comparar</strong>
+<p style="margin: 8px 0 0 0;">Determinar valores mayores o menores.</p>
+</div>
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; padding: 18px; border-radius: 8px;"><strong style="color: #92400e;">Calcular</strong>
+<p style="margin: 8px 0 0 0;">Obtener resultados como promedios.</p>
+</div>
+</div>
+</section>
+<!-- 4.4 UNIDIMENSIONALES -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">4.4 Arreglos unidimensionales</h3>
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; border-left: 6px solid #3B82F6; padding: 22px 26px; border-radius: 9px; margin-bottom: 22px;">
+<p style="margin: 0; font-size: 18px;">Un <strong>arreglo unidimensional</strong> organiza los elementos en una única secuencia.</p>
+</div>
+<p>Puede imaginarse como una fila de valores en la que cada elemento ocupa una posición determinada.</p>
+<div style="overflow-x: auto; margin: 22px 0;">
+<table style="width: 100%; border-collapse: collapse; min-width: 700px;">
+<thead>
+<tr style="background: #3B82F6; color: #ffffff;">
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Día</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: center;">Lunes</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: center;">Martes</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: center;">Miércoles</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: center;">Jueves</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: center;">Viernes</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Ventas</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">20</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">35</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">28</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">40</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">32</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px;">
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 18px; border-radius: 8px;"><strong style="color: #1d4ed8;">Nombres</strong>
+<p style="margin: 8px 0 0 0;">Colección de nombres de personas.</p>
+</div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 18px; border-radius: 8px;"><strong style="color: #047857;">Calificaciones</strong>
+<p style="margin: 8px 0 0 0;">Resultados de una evaluación.</p>
+</div>
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; padding: 18px; border-radius: 8px;"><strong style="color: #92400e;">Temperaturas</strong>
+<p style="margin: 8px 0 0 0;">Mediciones registradas durante varios días.</p>
+</div>
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 18px; border-radius: 8px;"><strong style="color: #1d4ed8;">Cantidades</strong>
+<p style="margin: 8px 0 0 0;">Existencias de diferentes productos.</p>
+</div>
+</div>
+</section>
+<!-- 4.5 MULTIDIMENSIONALES -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">4.5 Arreglos multidimensionales</h3>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; border-left: 6px solid #10B981; padding: 22px 26px; border-radius: 9px; margin-bottom: 22px;">
+<p style="margin: 0; font-size: 18px;">Un <strong>arreglo multidimensional</strong> organiza los datos utilizando más de una dimensión.</p>
+</div>
+<p>La forma más común es el arreglo bidimensional, que organiza los elementos mediante <strong>filas y columnas</strong>, de manera similar a una tabla.</p>
+<div style="overflow-x: auto; margin: 22px 0;">
+<table style="width: 100%; border-collapse: collapse; min-width: 700px;">
+<thead>
+<tr style="background: #3B82F6; color: #ffffff;">
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Estudiante</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: center;">Evaluación 1</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: center;">Evaluación 2</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: center;">Evaluación 3</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Estudiante 1</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">8.0</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">8.5</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">9.0</td>
+</tr>
+<tr style="background: #F9F9FB;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Estudiante 2</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">7.5</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">8.0</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center; background: #FFFBEB;"><strong>8.7</strong></td>
+</tr>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Estudiante 3</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">9.0</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">9.2</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">9.5</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; border-left: 5px solid #FBBF24; padding: 18px 22px; border-radius: 8px;">
+<p style="margin: 0;">Para localizar un valor se consideran dos dimensiones. En el ejemplo: <strong>Estudiante 2 + Evaluación 3 → 8.7</strong>.</p>
+</div>
+<h4 style="color: #1f2937; margin: 24px 0 14px 0; font-size: 20px;">Aplicaciones frecuentes</h4>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px;">
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 18px; border-radius: 8px;"><strong style="color: #1d4ed8;">Tablas</strong></div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 18px; border-radius: 8px;"><strong style="color: #047857;">Asientos</strong></div>
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; padding: 18px; border-radius: 8px;"><strong style="color: #92400e;">Horarios</strong></div>
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 18px; border-radius: 8px;"><strong style="color: #1d4ed8;">Matrices</strong></div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 18px; border-radius: 8px;"><strong style="color: #047857;">Tableros</strong></div>
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; padding: 18px; border-radius: 8px;"><strong style="color: #92400e;">Inventarios por ubicación</strong></div>
+</div>
+</section>
+<!-- 4.6 COMPARACIÓN DE DIMENSIONES -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">4.6 Arreglos unidimensionales y multidimensionales</h3>
+<div style="overflow-x: auto;">
+<table style="width: 100%; border-collapse: collapse; min-width: 700px;">
+<thead>
+<tr style="background: #3B82F6; color: #ffffff;">
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Característica</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Unidimensional</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Multidimensional</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Organización</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Una secuencia.</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Dos o más dimensiones.</td>
+</tr>
+<tr style="background: #F9F9FB;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Representación</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Fila de valores.</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Filas y columnas.</td>
+</tr>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Acceso</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Mediante una posición.</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Mediante varias posiciones.</td>
+</tr>
+<tr style="background: #F9F9FB;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Ejemplo</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Calificaciones de una persona.</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Calificaciones de varias personas.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- 4.7 REGISTRO -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">4.7 Concepto de registro</h3>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; border-left: 6px solid #10B981; padding: 22px 26px; border-radius: 9px; margin-bottom: 22px;">
+<p style="margin: 0; font-size: 18px;">Un <strong>registro</strong> es una estructura compuesta que permite agrupar diferentes datos relacionados con una misma entidad.</p>
+</div>
+<p>A diferencia de un arreglo, cuyos elementos normalmente pertenecen al mismo tipo, un registro puede contener valores de diferentes tipos.</p>
+<div style="background: #F9F9FB; border: 1px solid #E5E7EB; padding: 22px 24px; border-radius: 9px; margin: 22px 0;">
+<h4 style="color: #3b82f6; margin: 0 0 14px 0;">Ejemplo: registro de producto</h4>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px;">
+<div style="background: #EFF6FF; padding: 16px; border-radius: 8px;"><strong style="color: #1d4ed8;">Código</strong>
+<p style="margin: 7px 0 0 0;">PRD-001</p>
+</div>
+<div style="background: #ECFDF5; padding: 16px; border-radius: 8px;"><strong style="color: #047857;">Nombre</strong>
+<p style="margin: 7px 0 0 0;">Teclado</p>
+</div>
+<div style="background: #FFFBEB; padding: 16px; border-radius: 8px;"><strong style="color: #92400e;">Precio</strong>
+<p style="margin: 7px 0 0 0;">25.50</p>
+</div>
+<div style="background: #EFF6FF; padding: 16px; border-radius: 8px;"><strong style="color: #1d4ed8;">Cantidad</strong>
+<p style="margin: 7px 0 0 0;">15</p>
+</div>
+<div style="background: #ECFDF5; padding: 16px; border-radius: 8px;"><strong style="color: #047857;">Disponible</strong>
+<p style="margin: 7px 0 0 0;">Verdadero</p>
+</div>
+</div>
+</div>
+<p>El registro completo representa una única entidad: en este caso, un producto.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px;"><span style="background: #EFF6FF; color: #1d4ed8; padding: 8px 14px; border-radius: 20px; font-weight: 600;">Personas</span> <span style="background: #ECFDF5; color: #047857; padding: 8px 14px; border-radius: 20px; font-weight: 600;">Estudiantes</span> <span style="background: #FFFBEB; color: #92400e; padding: 8px 14px; border-radius: 20px; font-weight: 600;">Productos</span> <span style="background: #EFF6FF; color: #1d4ed8; padding: 8px 14px; border-radius: 20px; font-weight: 600;">Vehículos</span> <span style="background: #ECFDF5; color: #047857; padding: 8px 14px; border-radius: 20px; font-weight: 600;">Clientes</span> <span style="background: #FFFBEB; color: #92400e; padding: 8px 14px; border-radius: 20px; font-weight: 600;">Reservaciones</span></div>
+</section>
+<!-- 4.8 CAMPOS -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">4.8 Campos de un registro</h3>
+<p>Cada dato almacenado dentro de un registro se identifica mediante un <strong>campo</strong>. Cada campo representa una característica específica de la entidad.</p>
+<div style="overflow-x: auto; margin: 22px 0;">
+<table style="width: 100%; border-collapse: collapse; min-width: 650px;">
+<thead>
+<tr style="background: #3B82F6; color: #ffffff;">
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Campo</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Valor</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Tipo de información</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Carné</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">EST-001</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Identificador</td>
+</tr>
+<tr style="background: #F9F9FB;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Nombre</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Andrea López</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Texto</td>
+</tr>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Edad</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">21</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Número entero</td>
+</tr>
+<tr style="background: #F9F9FB;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Promedio</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">8.7</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Número decimal</td>
+</tr>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Activo</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Verdadero</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Booleano</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div style="background: #ECFDF5; border-left: 5px solid #10B981; padding: 18px 22px; border-radius: 8px;">
+<p style="margin: 0;">El nombre de cada campo permite comprender qué representa el valor almacenado y facilita acceder a una característica específica de la entidad.</p>
+</div>
+</section>
+<!-- 4.9 ACCESO REGISTRO -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">4.9 Organización y acceso en un registro</h3>
+<p>En un registro, los datos no se identifican principalmente mediante su posición, sino mediante el nombre o significado de sus campos.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 18px; margin: 22px 0;">
+<div style="flex: 1 1 300px; background: #F9F9FB; border: 1px solid #E5E7EB; padding: 22px; border-radius: 9px;">
+<h4 style="color: #1f2937; margin: 0 0 12px 0;">Producto</h4>
+<p style="margin: 0 0 5px 0;">Código: PRD-001</p>
+<p style="margin: 0 0 5px 0;">Nombre: Monitor</p>
+<p style="margin: 0 0 5px 0;"><strong>Precio: 180.00</strong></p>
+<p style="margin: 0 0 5px 0;"><strong>Cantidad: 8</strong></p>
+<p style="margin: 0;">Disponible: Verdadero</p>
+</div>
+<div style="flex: 1 1 300px;">
+<div style="background: #EFF6FF; border-left: 5px solid #3B82F6; padding: 18px 20px; border-radius: 8px; margin-bottom: 14px;"><strong style="color: #1d4ed8;">Consultar precio</strong>
+<p style="margin: 7px 0 0 0;">Precio → 180.00</p>
+</div>
+<div style="background: #ECFDF5; border-left: 5px solid #10B981; padding: 18px 20px; border-radius: 8px;"><strong style="color: #047857;">Consultar cantidad</strong>
+<p style="margin: 7px 0 0 0;">Cantidad → 8</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 4.10 DIFERENCIAS -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">4.10 Diferencias entre arreglos y registros</h3>
+<div style="overflow-x: auto;">
+<table style="width: 100%; border-collapse: collapse; min-width: 750px;">
+<thead>
+<tr style="background: #3B82F6; color: #ffffff;">
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Característica</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Arreglo</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Registro</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Tipo de datos</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Generalmente elementos del mismo tipo.</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Puede contener diferentes tipos.</td>
+</tr>
+<tr style="background: #F9F9FB;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Organización</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Posiciones o índices.</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Campos.</td>
+</tr>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Propósito</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Agrupar valores similares.</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Representar una entidad.</td>
+</tr>
+<tr style="background: #F9F9FB;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Acceso</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Mediante índice o posición.</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Mediante campo.</td>
+</tr>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Ejemplo</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Conjunto de calificaciones.</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Datos de un estudiante.</td>
+</tr>
+<tr style="background: #F9F9FB;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Estructura</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Generalmente homogénea.</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Generalmente heterogénea.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 18px; margin-top: 22px;">
+<div style="flex: 1 1 300px; background: #EFF6FF; border: 1px solid #BFDBFE; padding: 20px; border-radius: 9px;"><strong style="color: #1d4ed8;">¿Necesito almacenar muchos valores similares?</strong>
+<p style="margin: 8px 0 0 0;">Un arreglo puede ser una alternativa adecuada.</p>
+</div>
+<div style="flex: 1 1 300px; background: #ECFDF5; border: 1px solid #A7F3D0; padding: 20px; border-radius: 9px;"><strong style="color: #047857;">¿Necesito representar diferentes características de una entidad?</strong>
+<p style="margin: 8px 0 0 0;">Un registro puede resultar más apropiado.</p>
+</div>
+</div>
+</section>
+<!-- 4.11 EJEMPLO CALIFICACIONES -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">4.11 Ejemplo de aplicación: calificaciones de un grupo</h3>
+<p>Supóngase que se desea almacenar las calificaciones obtenidas por cinco personas en una evaluación.</p>
+<div style="overflow-x: auto; margin: 22px 0;">
+<table style="width: 100%; border-collapse: collapse; min-width: 550px;">
+<thead>
+<tr style="background: #3B82F6; color: #ffffff;">
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: center;">Índice</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: center;">Calificación</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background: #FFFFFF;">
+<td style="padding: 12px; border: 1px solid #D1D5DB; text-align: center;">0</td>
+<td style="padding: 12px; border: 1px solid #D1D5DB; text-align: center;">8.5</td>
+</tr>
+<tr style="background: #F9F9FB;">
+<td style="padding: 12px; border: 1px solid #D1D5DB; text-align: center;">1</td>
+<td style="padding: 12px; border: 1px solid #D1D5DB; text-align: center;">7.8</td>
+</tr>
+<tr style="background: #FFFFFF;">
+<td style="padding: 12px; border: 1px solid #D1D5DB; text-align: center;">2</td>
+<td style="padding: 12px; border: 1px solid #D1D5DB; text-align: center;">9.0</td>
+</tr>
+<tr style="background: #F9F9FB;">
+<td style="padding: 12px; border: 1px solid #D1D5DB; text-align: center;">3</td>
+<td style="padding: 12px; border: 1px solid #D1D5DB; text-align: center;">8.2</td>
+</tr>
+<tr style="background: #FFFFFF;">
+<td style="padding: 12px; border: 1px solid #D1D5DB; text-align: center;">4</td>
+<td style="padding: 12px; border: 1px solid #D1D5DB; text-align: center;">9.5</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 20px 24px; border-radius: 9px;">
+<h4 style="color: #047857; margin: 0 0 12px 0;">Con esta estructura se puede</h4>
+<ul style="margin: 0; padding-left: 24px;">
+<li style="margin-bottom: 7px;">Calcular el promedio.</li>
+<li style="margin-bottom: 7px;">Encontrar la calificación más alta.</li>
+<li style="margin-bottom: 7px;">Encontrar la calificación más baja.</li>
+<li>Contar cuántas personas aprobaron.</li>
+</ul>
+</div>
+</section>
+<!-- 4.12 EJEMPLO PRODUCTO -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">4.12 Ejemplo de aplicación: información de un producto</h3>
+<p>Un sistema de inventario necesita representar un producto mediante diferentes características. Como los datos no son todos del mismo tipo, resulta conveniente organizarlos mediante un registro.</p>
+<div style="overflow-x: auto; margin: 22px 0;">
+<table style="width: 100%; border-collapse: collapse; min-width: 600px;">
+<thead>
+<tr style="background: #3B82F6; color: #ffffff;">
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Campo</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Valor</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Código</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">PRD-025</td>
+</tr>
+<tr style="background: #F9F9FB;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Nombre</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Mouse inalámbrico</td>
+</tr>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Precio</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">18.50</td>
+</tr>
+<tr style="background: #F9F9FB;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Cantidad</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">30</td>
+</tr>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Disponible</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Verdadero</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- 4.13 EJEMPLO ASIENTOS -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">4.13 Ejemplo de aplicación: asientos de una sala</h3>
+<p>Una sala puede organizar sus asientos mediante filas y columnas. Esta organización puede representarse mediante un arreglo bidimensional.</p>
+<div style="overflow-x: auto; margin: 22px 0;">
+<table style="width: 100%; border-collapse: collapse; min-width: 650px;">
+<thead>
+<tr style="background: #3B82F6; color: #ffffff;">
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: center;"></th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: center;">Columna 1</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: center;">Columna 2</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: center;">Columna 3</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: center;">Columna 4</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600; text-align: center;">Fila A</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">A1</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">A2</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">A3</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">A4</td>
+</tr>
+<tr style="background: #F9F9FB;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600; text-align: center;">Fila B</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">B1</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">B2</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center; background: #FFFBEB;"><strong>B3</strong></td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">B4</td>
+</tr>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600; text-align: center;">Fila C</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">C1</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">C2</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">C3</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; text-align: center;">C4</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div style="background: #FFFBEB; border-left: 5px solid #FBBF24; padding: 18px 22px; border-radius: 8px;">
+<p style="margin: 0;">Para identificar el asiento <strong>B3</strong> se necesita conocer la fila B y la columna 3. Esta misma lógica puede utilizarse en salas de cine, aulas, aviones, estadios o estacionamientos.</p>
+</div>
+</section>
+<!-- 4.14 HORARIO -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">4.14 Ejemplo de aplicación: horario académico</h3>
+<p>Un horario puede comprenderse como información organizada mediante dos dimensiones: los horarios y los días.</p>
+<div style="overflow-x: auto; margin: 22px 0;">
+<table style="width: 100%; border-collapse: collapse; min-width: 700px;">
+<thead>
+<tr style="background: #3B82F6; color: #ffffff;">
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Hora</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Lunes</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Martes</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Miércoles</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">8:00</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Matemática</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Programación</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Matemática</td>
+</tr>
+<tr style="background: #F9F9FB;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">10:00</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Redes</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB; background: #ECFDF5;"><strong>Bases de Datos</strong></td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Programación</td>
+</tr>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">1:00</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Inglés</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Redes</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Bases de Datos</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div style="background: #ECFDF5; border-left: 5px solid #10B981; padding: 18px 22px; border-radius: 8px;">
+<p style="margin: 0;">La combinación <strong>Martes + 10:00</strong> permite localizar la asignatura <strong>Bases de Datos</strong>.</p>
+</div>
+</section>
+<!-- 4.15 COMBINACIÓN -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">4.15 Arreglos y registros trabajando juntos</h3>
+<p>Los arreglos y registros no necesariamente se utilizan de manera aislada. En sistemas informáticos pueden combinarse para representar información más completa.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: stretch; gap: 14px; margin: 24px 0;">
+<div style="flex: 1 1 230px; background: #EFF6FF; border: 1px solid #BFDBFE; padding: 22px; border-radius: 9px; text-align: center;"><strong style="color: #1d4ed8; font-size: 18px;"> Colección de estudiantes </strong>
+<p style="margin: 8px 0 0 0;">Organiza múltiples entidades.</p>
+</div>
+<div style="display: flex; align-items: center; justify-content: center; color: #3b82f6; font-size: 28px; font-weight: bold;">→</div>
+<div style="flex: 1 1 230px; background: #ECFDF5; border: 1px solid #A7F3D0; padding: 22px; border-radius: 9px; text-align: center;"><strong style="color: #047857; font-size: 18px;"> Registro de estudiante </strong>
+<p style="margin: 8px 0 0 0;">Representa a una persona.</p>
+</div>
+<div style="display: flex; align-items: center; justify-content: center; color: #3b82f6; font-size: 28px; font-weight: bold;">→</div>
+<div style="flex: 1 1 230px; background: #FFFBEB; border: 1px solid #FDE68A; padding: 22px; border-radius: 9px; text-align: center;"><strong style="color: #92400e; font-size: 18px;"> Campos </strong>
+<p style="margin: 8px 0 0 0;">Carné, nombre, edad, promedio y estado.</p>
+</div>
+</div>
+<div style="background: #F9F9FB; border: 1px solid #E5E7EB; padding: 22px 24px; border-radius: 9px;">
+<h4 style="color: #1f2937; margin: 0 0 14px 0;">Ejemplo conceptual</h4>
+<p style="margin: 0 0 5px 0;"><strong>Carné:</strong> EST-001</p>
+<p style="margin: 0 0 5px 0;"><strong>Nombre:</strong> Andrea López</p>
+<p style="margin: 0 0 5px 0;"><strong>Edad:</strong> 21</p>
+<p style="margin: 0 0 5px 0;"><strong>Promedio:</strong> 8.7</p>
+<p style="margin: 0;"><strong>Activo:</strong> Verdadero</p>
+</div>
+<div style="background: #ECFDF5; border-left: 5px solid #10B981; padding: 18px 22px; border-radius: 8px; margin-top: 20px;">
+<p style="margin: 0;">Esta combinación permite administrar grandes cantidades de entidades manteniendo organizada la información correspondiente a cada una.</p>
+</div>
+</section>
+<!-- CIERRE -->
+<div style="background: #1F2937; color: #ffffff; padding: 26px 30px; border-radius: 10px; margin-top: 30px;">
+<h3 style="margin: 0 0 12px 0; color: #fbbf24; font-size: 22px;">Síntesis</h3>
+<p style="margin: 0 0 10px 0;">Un <strong>arreglo</strong> permite almacenar múltiples elementos, generalmente del mismo tipo, organizados mediante posiciones o índices.</p>
+<p style="margin: 0 0 10px 0;">Los arreglos <strong>unidimensionales</strong> organizan los datos en una única secuencia, mientras que los <strong>multidimensionales</strong> utilizan dos o más dimensiones, como filas y columnas.</p>
+<p style="margin: 0 0 10px 0;">Un <strong>registro</strong> permite agrupar diferentes características relacionadas con una misma entidad y cada una de estas características se identifica mediante un campo.</p>
+<p style="margin: 0;">Los arreglos son apropiados para colecciones de valores similares, mientras que los registros resultan adecuados para representar entidades con diferentes características. Ambas estructuras pueden combinarse para organizar información de mayor complejidad.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</article>
+</div></main><div class="nav-buttons">
+<a href="../html/3-introduccion-a-las-estructuras-de-datos-compuest.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/5-seleccion-y-aplicacion-de-estructuras-simples-y-.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+</div>
+<footer id="siteFooter"><div id="siteFooterContent"> <div id="packageLicense" class="cc"> <p> <span class="license-label">Licencia: </span><a href="https://creativecommons.org/licenses/by/4.0/" class="license">Creative Commons: Reconocimiento 4.0</a></p>
+</div>
+</div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>

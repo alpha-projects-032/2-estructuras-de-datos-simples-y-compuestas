@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page-msqphr4t-up1pdj1q5">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.3">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="license" type="text/html" href="https://creativecommons.org/licenses/by/4.0/">
+<title>1. Conceptos básicos de datos y estructuras de datos | 2. Estructuras de Datos Simples y Compuestas</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script>window.exeXapi={"odeId":"","packageTitle":"2. Estructuras de Datos Simples y Compuestas","language":"es"};</script><script src="../libs/xapi/exe_xapi.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><link rel="stylesheet" href="../theme/style.css">
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#page-msqphr4t-up1pdj1q5" id="skipNav">Skip to content</a> <nav id="siteNav">
+<ul>
+<li> <a href="../index.html" class="main-node no-ch">Inicio</a>
+</li>
+<li class="active"> <a href="../html/1-conceptos-basicos-de-datos-y-estructuras-de-dato.html" class="active no-ch">1. Conceptos básicos de datos y estructuras de datos</a>
+</li>
+<li> <a href="../html/2-estructuras-de-datos-simples.html" class="no-ch">2. Estructuras de datos simples</a>
+</li>
+<li> <a href="../html/3-introduccion-a-las-estructuras-de-datos-compuest.html" class="no-ch">3. Introducción a las estructuras de datos compuestas</a>
+</li>
+<li> <a href="../html/4-arreglos-y-registros-como-estructuras-compuestas.html" class="no-ch">4. Arreglos y registros como estructuras compuestas</a>
+</li>
+<li> <a href="../html/5-seleccion-y-aplicacion-de-estructuras-simples-y-.html" class="no-ch">5.	Selección y aplicación de estructuras simples y compuestas</a>
+</li>
+<li> <a href="../html/repasando-estructuras-de-datos-simples-y-compuesta.html" class="no-ch">Repasando: Estructuras de Datos Simples y Compuestas</a>
+</li>
+</ul>
+</nav><main id="page-msqphr4t-up1pdj1q5" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">2. Estructuras de Datos Simples y Compuestas</p></div>
+<div class="page-header"><h1 class="page-title">1. Conceptos básicos de datos y estructuras de datos</h1></div>
+</header><div id="page-content-page-msqphr4t-up1pdj1q5" class="page-content">
+<article id="block-msqpkdo0-0xf8akvyj" class="box">
+<header class="box-head no-icon">
+<h1 class="box-title">Contenido</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1786576577327-ngpi9njla" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1786576577327-ngpi9njla&quot;}">
+<div class="exe-text-template">
+    <div style="font-family: Arial, Helvetica, sans-serif; color: #1f2937; line-height: 1.65; max-width: 1200px; margin: 0 auto;"><!-- ENCABEZADO PRINCIPAL -->
+<div style="background: #3B82F6; color: #ffffff; padding: 26px 30px; border-radius: 10px; margin-bottom: 24px;">
+<div style="display: inline-block; background: #FBBF24; color: #1f2937; padding: 5px 12px; border-radius: 20px; font-size: 14px; font-weight: bold; margin-bottom: 12px;">Estructuras de datos simples y compuestas</div>
+<h2 style="margin: 0 0 10px 0; color: #ffffff; font-size: 29px; font-weight: 600;">Conceptos básicos de datos y estructuras de datos</h2>
+<p style="margin: 0; color: #ffffff; font-size: 17px;">Comprender qué es un dato, cómo se organizan los datos y por qué las estructuras de datos son fundamentales para representar y procesar información dentro de los sistemas informáticos.</p>
+</div>
+<!-- INTRODUCCIÓN -->
+<div style="background: #F9F9FB; border: 1px solid #E5E7EB; border-left: 6px solid #10B981; padding: 20px 24px; border-radius: 8px; margin-bottom: 30px;">
+<h3 style="color: #1f2937; margin: 0 0 12px 0; font-size: 22px;">Introducción</h3>
+<p style="margin: 0 0 12px 0;">En el desarrollo de software, los datos constituyen la materia prima con la que trabajan los programas. Cada nombre, número, fecha, estado, código o registro representa información que debe almacenarse y organizarse de una manera determinada.</p>
+<p style="margin: 0 0 12px 0;">Cuando la cantidad de datos aumenta, no basta con almacenarlos de forma aislada. Es necesario establecer mecanismos que permitan agruparlos, relacionarlos, consultarlos y modificarlos de manera ordenada.</p>
+<p style="margin: 0;">En este contexto aparecen las <strong>estructuras de datos</strong>, que permiten representar la información de acuerdo con las necesidades de un problema.</p>
+</div>
+<!-- 1.1 QUÉ ES UN DATO -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">1.1 ¿Qué es un dato?</h3>
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; border-left: 6px solid #3B82F6; padding: 22px 26px; border-radius: 9px; margin-bottom: 22px;">
+<p style="margin: 0; font-size: 18px;">Un <strong>dato</strong> es una representación básica de un hecho, característica, valor o condición que puede ser almacenado y procesado por un sistema informático.</p>
+</div>
+<p>Por sí solo, un dato puede tener un significado limitado. Para interpretarlo correctamente es necesario conocer el contexto en el que se utiliza.</p>
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; padding: 22px 24px; border-radius: 9px; margin: 20px 0;">
+<h4 style="color: #3b82f6; margin: 0 0 12px 0; font-size: 20px;">Ejemplo</h4>
+<div style="background: #F9F9FB; border-left: 5px solid #FBBF24; padding: 16px 20px; border-radius: 7px; margin-bottom: 16px;">
+<p style="margin: 0; font-size: 22px; font-weight: bold;">25</p>
+</div>
+<p style="margin: 0 0 10px 0;">Este valor podría representar:</p>
+<ul style="padding-left: 24px; margin: 0;">
+<li style="margin-bottom: 7px;">La edad de una persona.</li>
+<li style="margin-bottom: 7px;">La cantidad de productos disponibles.</li>
+<li style="margin-bottom: 7px;">Una temperatura.</li>
+<li style="margin-bottom: 7px;">El número de estudiantes de un grupo.</li>
+<li>La cantidad de solicitudes recibidas.</li>
+</ul>
+</div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 20px 24px; border-radius: 9px; margin-bottom: 22px;">
+<p style="margin: 0;">Cuando se incorpora un contexto, el dato adquiere un significado más preciso: <strong>Edad: 25 años.</strong></p>
+</div>
+<h4 style="color: #1f2937; margin: 22px 0 14px 0; font-size: 20px;">Ejemplos de datos</h4>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px;">
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 18px; border-radius: 9px;"><strong style="color: #1d4ed8;">Nombre</strong>
+<p style="margin: 8px 0 0 0;">Andrea</p>
+</div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 18px; border-radius: 9px;"><strong style="color: #047857;">Edad</strong>
+<p style="margin: 8px 0 0 0;">21</p>
+</div>
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; padding: 18px; border-radius: 9px;"><strong style="color: #92400e;">Estado</strong>
+<p style="margin: 8px 0 0 0;">Activo</p>
+</div>
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 18px; border-radius: 9px;"><strong style="color: #1d4ed8;">Código</strong>
+<p style="margin: 8px 0 0 0;">EST-001</p>
+</div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 18px; border-radius: 9px;"><strong style="color: #047857;">Fecha</strong>
+<p style="margin: 8px 0 0 0;">12/08/2026</p>
+</div>
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; padding: 18px; border-radius: 9px;"><strong style="color: #92400e;">Disponible</strong>
+<p style="margin: 8px 0 0 0;">Verdadero</p>
+</div>
+</div>
+</section>
+<!-- 1.2 ESTRUCTURA DE DATOS -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">1.2 ¿Qué es una estructura de datos?</h3>
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; border-left: 6px solid #3B82F6; padding: 22px 26px; border-radius: 9px; margin-bottom: 22px;">
+<p style="margin: 0; font-size: 18px;">Una <strong>estructura de datos</strong> es una forma organizada de almacenar, relacionar y administrar datos dentro de un programa.</p>
+</div>
+<p>Su función principal consiste en facilitar el manejo de la información y permitir que los algoritmos realicen operaciones sobre ella de manera ordenada.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 22px 0;">
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-top: 5px solid #3B82F6; padding: 18px; border-radius: 8px;"><strong style="color: #1d4ed8;">Almacenar</strong>
+<p style="margin: 8px 0 0 0;">Guardar información para utilizarla posteriormente.</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-top: 5px solid #10B981; padding: 18px; border-radius: 8px;"><strong style="color: #047857;">Consultar</strong>
+<p style="margin: 8px 0 0 0;">Obtener un elemento previamente almacenado.</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-top: 5px solid #FBBF24; padding: 18px; border-radius: 8px;"><strong style="color: #92400e;">Buscar</strong>
+<p style="margin: 8px 0 0 0;">Localizar información mediante algún criterio.</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-top: 5px solid #3B82F6; padding: 18px; border-radius: 8px;"><strong style="color: #1d4ed8;">Agregar</strong>
+<p style="margin: 8px 0 0 0;">Incorporar nuevos elementos.</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-top: 5px solid #10B981; padding: 18px; border-radius: 8px;"><strong style="color: #047857;">Modificar</strong>
+<p style="margin: 8px 0 0 0;">Cambiar valores existentes.</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-top: 5px solid #FBBF24; padding: 18px; border-radius: 8px;"><strong style="color: #92400e;">Eliminar</strong>
+<p style="margin: 8px 0 0 0;">Retirar elementos de la estructura.</p>
+</div>
+</div>
+<div style="background: #F9F9FB; border: 1px solid #E5E7EB; padding: 22px 24px; border-radius: 9px;">
+<h4 style="color: #1f2937; margin: 0 0 14px 0;">De un dato individual a una estructura</h4>
+<div style="display: flex; flex-wrap: wrap; gap: 16px;">
+<div style="flex: 1 1 280px; background: #FFFFFF; border-left: 5px solid #3B82F6; padding: 18px; border-radius: 7px;"><strong>Dato individual</strong>
+<p style="margin: 8px 0 0 0;">Edad: 25</p>
+</div>
+<div style="flex: 1 1 280px; background: #FFFFFF; border-left: 5px solid #10B981; padding: 18px; border-radius: 7px;"><strong>Conjunto de datos</strong>
+<p style="margin: 8px 0 0 0;">18, 20, 21, 19, 22, 24, 20, 23</p>
+</div>
+</div>
+<p style="margin: 18px 0 0 0;">Una estructura permite organizar estos valores para posteriormente recorrerlos, buscarlos, modificarlos o utilizarlos en diferentes operaciones.</p>
+</div>
+</section>
+<!-- 1.3 IMPORTANCIA -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">1.3 Importancia de organizar los datos</h3>
+<p>La organización de los datos es fundamental para que un sistema informático pueda trabajar de manera eficiente. Cuando la cantidad de información aumenta, una organización inadecuada puede dificultar su localización, actualización y procesamiento.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin-top: 22px;">
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 20px; border-radius: 8px;"><strong style="color: #1d4ed8;">Acceso a la información</strong>
+<p style="margin: 8px 0 0 0;">Permite localizar y consultar datos con mayor facilidad.</p>
+</div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 20px; border-radius: 8px;"><strong style="color: #047857;">Procesamiento</strong>
+<p style="margin: 8px 0 0 0;">Facilita aplicar operaciones sobre conjuntos completos de información.</p>
+</div>
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; padding: 20px; border-radius: 8px;"><strong style="color: #92400e;">Reducción de errores</strong>
+<p style="margin: 8px 0 0 0;">Disminuye la posibilidad de perder, duplicar o modificar incorrectamente los datos.</p>
+</div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 20px; border-radius: 8px;"><strong style="color: #047857;">Mantenimiento</strong>
+<p style="margin: 8px 0 0 0;">Facilita comprender, modificar y ampliar un programa.</p>
+</div>
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 20px; border-radius: 8px;"><strong style="color: #1d4ed8;">Eficiencia</strong>
+<p style="margin: 8px 0 0 0;">Puede mejorar la rapidez de búsquedas, inserciones y modificaciones.</p>
+</div>
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; padding: 20px; border-radius: 8px;"><strong style="color: #92400e;">Organización</strong>
+<p style="margin: 8px 0 0 0;">Permite representar problemas complejos de una forma más clara.</p>
+</div>
+</div>
+</section>
+<!-- 1.4 DATOS SIMPLES Y COMPUESTOS -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">1.4 Diferencia entre datos simples y datos compuestos</h3>
+<p>Los datos pueden clasificarse de manera introductoria en <strong>simples</strong> y <strong>compuestos</strong>, dependiendo de la cantidad de valores que representan y de la forma en que se organizan.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 18px; margin: 22px 0;">
+<div style="flex: 1 1 300px; background: #EFF6FF; border: 1px solid #BFDBFE; padding: 22px; border-radius: 9px;">
+<h4 style="color: #1d4ed8; margin: 0 0 12px 0; font-size: 20px;">Datos simples</h4>
+<p>Un dato simple representa un único valor.</p>
+<ul style="margin: 0; padding-left: 22px;">
+<li style="margin-bottom: 7px;">Edad: 25</li>
+<li style="margin-bottom: 7px;">Temperatura: 28.5</li>
+<li style="margin-bottom: 7px;">Estado: Verdadero</li>
+<li>Inicial: A</li>
+</ul>
+</div>
+<div style="flex: 1 1 300px; background: #ECFDF5; border: 1px solid #A7F3D0; padding: 22px; border-radius: 9px;">
+<h4 style="color: #047857; margin: 0 0 12px 0; font-size: 20px;">Datos compuestos</h4>
+<p>Un dato compuesto agrupa varios valores relacionados dentro de una misma estructura.</p>
+<ul style="margin: 0; padding-left: 22px;">
+<li style="margin-bottom: 7px;">Nombre: Carlos</li>
+<li style="margin-bottom: 7px;">Edad: 25</li>
+<li style="margin-bottom: 7px;">Correo: carlos@ejemplo.com</li>
+<li>Estado: Activo</li>
+</ul>
+</div>
+</div>
+<div style="overflow-x: auto; margin-top: 24px;">
+<table style="width: 100%; border-collapse: collapse; min-width: 650px;">
+<thead>
+<tr style="background: #3B82F6; color: #ffffff;">
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Característica</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Datos simples</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Datos compuestos</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Cantidad de valores</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Representan un único valor.</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Agrupan varios valores.</td>
+</tr>
+<tr style="background: #F9F9FB;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Organización</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Individual.</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Conjunto o estructura.</td>
+</tr>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Uso</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Características específicas.</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Información relacionada.</td>
+</tr>
+<tr style="background: #F9F9FB;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Ejemplo</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Edad = 25</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Datos de una persona.</td>
+</tr>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Complejidad</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Menor.</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Mayor.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; border-left: 5px solid #FBBF24; padding: 18px 22px; border-radius: 8px; margin-top: 22px;">
+<p style="margin: 0;">La diferencia principal consiste en que un <strong>dato simple</strong> representa una unidad de información, mientras que un <strong>dato compuesto</strong> permite organizar varias unidades relacionadas.</p>
+</div>
+</section>
+<!-- 1.5 SITUACIONES COTIDIANAS -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">1.5 Ejemplos en situaciones cotidianas</h3>
+<p>Las estructuras de datos pueden comprenderse mediante situaciones comunes en las que diferentes elementos necesitan organizarse.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin-top: 22px;">
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-top: 5px solid #3B82F6; padding: 20px; border-radius: 9px;">
+<h4 style="color: #1d4ed8; margin: 0 0 10px 0;">Lista de compras</h4>
+<p style="margin: 0;">Productos como leche, pan, arroz, huevos y café pueden organizarse dentro de una misma lista.</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-top: 5px solid #10B981; padding: 20px; border-radius: 9px;">
+<h4 style="color: #047857; margin: 0 0 10px 0;">Agenda de contactos</h4>
+<p style="margin: 0;">Cada contacto puede incluir nombre, teléfono, correo electrónico y dirección.</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-top: 5px solid #FBBF24; padding: 20px; border-radius: 9px;">
+<h4 style="color: #92400e; margin: 0 0 10px 0;">Fila de atención</h4>
+<p style="margin: 0;">Las personas pueden organizarse de acuerdo con el orden en que llegan para posteriormente ser atendidas.</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-top: 5px solid #3B82F6; padding: 20px; border-radius: 9px;">
+<h4 style="color: #1d4ed8; margin: 0 0 10px 0;">Carpetas y documentos</h4>
+<p style="margin: 0;">Los archivos pueden organizarse mediante carpetas y subcarpetas para facilitar su localización.</p>
+</div>
+</div>
+<div style="background: #F9F9FB; border: 1px solid #E5E7EB; padding: 22px 24px; border-radius: 9px; margin-top: 22px;">
+<h4 style="color: #1f2937; margin: 0 0 14px 0;">Ejemplo de organización de carpetas</h4>
+<div style="background: #1F2937; color: #ffffff; padding: 18px 22px; border-radius: 8px; font-family: Consolas, Monaco, monospace;">
+<div>Documentos</div>
+<div style="padding-left: 20px;">└── Universidad</div>
+<div style="padding-left: 40px;">└── Estructuras de Datos</div>
+<div style="padding-left: 60px;">└── Actividades</div>
+</div>
+</div>
+</section>
+<!-- 1.6 SISTEMAS INFORMÁTICOS -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">1.6 Ejemplos en sistemas informáticos</h3>
+<p>Los sistemas informáticos utilizan estructuras de datos constantemente para almacenar, relacionar y administrar información.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin-top: 22px;">
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 20px; border-radius: 9px;"><strong style="color: #1d4ed8;">Sistema académico</strong>
+<p style="margin: 8px 0 0 0;">Organiza estudiantes, asignaturas, calificaciones, grupos y matrículas.</p>
+</div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 20px; border-radius: 9px;"><strong style="color: #047857;">Sistema de inventario</strong>
+<p style="margin: 8px 0 0 0;">Administra códigos, nombres, precios, cantidades y categorías de productos.</p>
+</div>
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; padding: 20px; border-radius: 9px;"><strong style="color: #92400e;">Atención al cliente</strong>
+<p style="margin: 8px 0 0 0;">Gestiona solicitudes y puede establecer el orden en que deben procesarse.</p>
+</div>
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 20px; border-radius: 9px;"><strong style="color: #1d4ed8;">Comercio electrónico</strong>
+<p style="margin: 8px 0 0 0;">Relaciona productos, clientes, pedidos, pagos e inventarios.</p>
+</div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 20px; border-radius: 9px;"><strong style="color: #047857;">Aplicaciones de navegación</strong>
+<p style="margin: 8px 0 0 0;">Organizan lugares, calles, rutas, distancias y conexiones entre distintos puntos.</p>
+</div>
+</div>
+</section>
+<!-- 1.7 EVOLUCIÓN -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">1.7 De los datos individuales a las estructuras</h3>
+<p>La necesidad de utilizar estructuras de datos aumenta a medida que crece la cantidad de información que debe administrar un sistema.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: stretch; gap: 14px; margin-top: 24px;">
+<div style="flex: 1 1 240px; background: #EFF6FF; border: 1px solid #BFDBFE; padding: 22px; border-radius: 9px;">
+<div style="display: inline-block; background: #3B82F6; color: #ffffff; padding: 5px 12px; border-radius: 20px; font-weight: bold; margin-bottom: 12px;">Nivel 1</div>
+<h4 style="color: #1d4ed8; margin: 0 0 10px 0;">Dato individual</h4>
+<p style="margin: 0;">Producto: Teclado</p>
+</div>
+<div style="display: flex; align-items: center; justify-content: center; color: #3b82f6; font-size: 28px; font-weight: bold;">→</div>
+<div style="flex: 1 1 240px; background: #ECFDF5; border: 1px solid #A7F3D0; padding: 22px; border-radius: 9px;">
+<div style="display: inline-block; background: #10B981; color: #ffffff; padding: 5px 12px; border-radius: 20px; font-weight: bold; margin-bottom: 12px;">Nivel 2</div>
+<h4 style="color: #047857; margin: 0 0 10px 0;">Datos relacionados</h4>
+<p style="margin: 0 0 5px 0;">Producto: Teclado</p>
+<p style="margin: 0 0 5px 0;">Precio: 25.00</p>
+<p style="margin: 0 0 5px 0;">Cantidad: 10</p>
+<p style="margin: 0;">Disponible: Sí</p>
+</div>
+<div style="display: flex; align-items: center; justify-content: center; color: #3b82f6; font-size: 28px; font-weight: bold;">→</div>
+<div style="flex: 1 1 240px; background: #FFFBEB; border: 1px solid #FDE68A; padding: 22px; border-radius: 9px;">
+<div style="display: inline-block; background: #FBBF24; color: #1f2937; padding: 5px 12px; border-radius: 20px; font-weight: bold; margin-bottom: 12px;">Nivel 3</div>
+<h4 style="color: #92400e; margin: 0 0 10px 0;">Conjunto de productos</h4>
+<p style="margin: 0 0 5px 0;">Teclado</p>
+<p style="margin: 0 0 5px 0;">Monitor</p>
+<p style="margin: 0 0 5px 0;">Mouse</p>
+<p style="margin: 0;">Impresora</p>
+</div>
+</div>
+<div style="background: #ECFDF5; border-left: 5px solid #10B981; padding: 18px 22px; border-radius: 8px; margin-top: 22px;">
+<p style="margin: 0;">A medida que aumenta la cantidad de información, también aumenta la importancia de seleccionar una estructura que permita organizarla y procesarla adecuadamente.</p>
+</div>
+</section>
+<!-- CIERRE -->
+<div style="background: #1F2937; color: #ffffff; padding: 26px 30px; border-radius: 10px; margin-top: 30px;">
+<h3 style="margin: 0 0 12px 0; color: #fbbf24; font-size: 22px;">Síntesis</h3>
+<p style="margin: 0 0 10px 0;">Un <strong>dato</strong> representa un valor, hecho o característica que puede ser almacenado y procesado por un programa.</p>
+<p style="margin: 0 0 10px 0;">Una <strong>estructura de datos</strong> permite organizar uno o varios datos para facilitar su almacenamiento, acceso, modificación y procesamiento.</p>
+<p style="margin: 0 0 10px 0;">Los <strong>datos simples</strong> representan valores individuales, mientras que los <strong>datos compuestos</strong> permiten agrupar diferentes elementos relacionados.</p>
+<p style="margin: 0;">Comprender estos conceptos constituye la base para estudiar estructuras más específicas y seleccionar posteriormente la alternativa más adecuada de acuerdo con el problema que se desea resolver.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</article>
+</div></main><div class="nav-buttons">
+<a href="../index.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/2-estructuras-de-datos-simples.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+</div>
+<footer id="siteFooter"><div id="siteFooterContent"> <div id="packageLicense" class="cc"> <p> <span class="license-label">Licencia: </span><a href="https://creativecommons.org/licenses/by/4.0/" class="license">Creative Commons: Reconocimiento 4.0</a></p>
+</div>
+</div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>

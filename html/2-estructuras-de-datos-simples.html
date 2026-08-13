@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page-msqpi0n5-q5uxrm1kr">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.3">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="license" type="text/html" href="https://creativecommons.org/licenses/by/4.0/">
+<title>2. Estructuras de datos simples | 2. Estructuras de Datos Simples y Compuestas</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script>window.exeXapi={"odeId":"","packageTitle":"2. Estructuras de Datos Simples y Compuestas","language":"es"};</script><script src="../libs/xapi/exe_xapi.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><link rel="stylesheet" href="../theme/style.css">
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#page-msqpi0n5-q5uxrm1kr" id="skipNav">Skip to content</a> <nav id="siteNav">
+<ul>
+<li> <a href="../index.html" class="main-node no-ch">Inicio</a>
+</li>
+<li> <a href="../html/1-conceptos-basicos-de-datos-y-estructuras-de-dato.html" class="no-ch">1. Conceptos básicos de datos y estructuras de datos</a>
+</li>
+<li class="active"> <a href="../html/2-estructuras-de-datos-simples.html" class="active no-ch">2. Estructuras de datos simples</a>
+</li>
+<li> <a href="../html/3-introduccion-a-las-estructuras-de-datos-compuest.html" class="no-ch">3. Introducción a las estructuras de datos compuestas</a>
+</li>
+<li> <a href="../html/4-arreglos-y-registros-como-estructuras-compuestas.html" class="no-ch">4. Arreglos y registros como estructuras compuestas</a>
+</li>
+<li> <a href="../html/5-seleccion-y-aplicacion-de-estructuras-simples-y-.html" class="no-ch">5.	Selección y aplicación de estructuras simples y compuestas</a>
+</li>
+<li> <a href="../html/repasando-estructuras-de-datos-simples-y-compuesta.html" class="no-ch">Repasando: Estructuras de Datos Simples y Compuestas</a>
+</li>
+</ul>
+</nav><main id="page-msqpi0n5-q5uxrm1kr" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">2. Estructuras de Datos Simples y Compuestas</p></div>
+<div class="page-header"><h1 class="page-title">2. Estructuras de datos simples</h1></div>
+</header><div id="page-content-page-msqpi0n5-q5uxrm1kr" class="page-content">
+<article id="block-msqpwu0m-4jb0hsd7n" class="box">
+<header class="box-head no-icon">
+<h1 class="box-title">Contenido</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1786577158387-og3iil47j" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1786577158387-og3iil47j&quot;}">
+<div class="exe-text-template">
+    <div style="font-family: Arial, Helvetica, sans-serif; color: #1f2937; line-height: 1.65; max-width: 1200px; margin: 0 auto;"><!-- ENCABEZADO PRINCIPAL -->
+<div style="background: #3B82F6; color: #ffffff; padding: 26px 30px; border-radius: 10px; margin-bottom: 24px;">
+<div style="display: inline-block; background: #FBBF24; color: #1f2937; padding: 5px 12px; border-radius: 20px; font-size: 14px; font-weight: bold; margin-bottom: 12px;">Estructuras de datos simples y compuestas</div>
+<h2 style="margin: 0 0 10px 0; color: #ffffff; font-size: 29px; font-weight: 600;">Estructuras de datos simples</h2>
+<p style="margin: 0; color: #ffffff; font-size: 17px;">Identificar los principales tipos de datos simples, sus características y la forma en que se utilizan para representar valores individuales dentro de un programa.</p>
+</div>
+<!-- INTRODUCCIÓN -->
+<div style="background: #F9F9FB; border: 1px solid #E5E7EB; border-left: 6px solid #10B981; padding: 20px 24px; border-radius: 8px; margin-bottom: 30px;">
+<h3 style="color: #1f2937; margin: 0 0 12px 0; font-size: 22px;">Introducción</h3>
+<p style="margin: 0 0 12px 0;">Las estructuras de datos simples representan la forma más básica de almacenar información dentro de un programa. Se utilizan cuando es necesario trabajar con valores individuales, como una edad, una cantidad, una letra, un nombre o una condición lógica.</p>
+<p style="margin: 0 0 12px 0;">Estos datos constituyen la base para construir estructuras más complejas. Antes de trabajar con arreglos, registros, listas u otras estructuras compuestas, es necesario comprender cómo se representan y utilizan los valores simples.</p>
+<p style="margin: 0;">Entre los tipos de datos simples más frecuentes se encuentran los datos numéricos, los caracteres, los textos y los valores lógicos o booleanos.</p>
+</div>
+<!-- 2.1 CONCEPTO -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">2.1 Concepto de dato simple</h3>
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; border-left: 6px solid #3B82F6; padding: 22px 26px; border-radius: 9px; margin-bottom: 22px;">
+<p style="margin: 0; font-size: 18px;">Un <strong>dato simple</strong> es aquel que representa un único valor dentro de un programa.</p>
+</div>
+<p>Por ejemplo, la edad de una persona puede almacenarse mediante un único valor:</p>
+<div style="background: #F9F9FB; border-left: 5px solid #FBBF24; padding: 16px 20px; border-radius: 7px; margin: 18px 0;">
+<p style="margin: 0; font-size: 18px;"><strong>Edad:</strong> 25</p>
+</div>
+<p>Otros ejemplos de datos simples son:</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 22px 0;">
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 18px; border-radius: 9px;"><strong style="color: #1d4ed8;">Altura</strong>
+<p style="margin: 8px 0 0 0;">1.75</p>
+</div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 18px; border-radius: 9px;"><strong style="color: #047857;">Inicial</strong>
+<p style="margin: 8px 0 0 0;">A</p>
+</div>
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; padding: 18px; border-radius: 9px;"><strong style="color: #92400e;">Nombre</strong>
+<p style="margin: 8px 0 0 0;">Carlos</p>
+</div>
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 18px; border-radius: 9px;"><strong style="color: #1d4ed8;">Disponible</strong>
+<p style="margin: 8px 0 0 0;">Verdadero</p>
+</div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 18px; border-radius: 9px;"><strong style="color: #047857;">Cantidad</strong>
+<p style="margin: 8px 0 0 0;">10</p>
+</div>
+</div>
+<h4 style="color: #1f2937; margin: 22px 0 14px 0; font-size: 20px;">Características generales</h4>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px;">
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-top: 5px solid #3B82F6; padding: 18px; border-radius: 8px;"><strong style="color: #1d4ed8;">Un solo valor</strong>
+<p style="margin: 8px 0 0 0;">Representa una unidad específica de información.</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-top: 5px solid #10B981; padding: 18px; border-radius: 8px;"><strong style="color: #047857;">Tipo definido</strong>
+<p style="margin: 8px 0 0 0;">Cada dato pertenece a una categoría determinada.</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-top: 5px solid #FBBF24; padding: 18px; border-radius: 8px;"><strong style="color: #92400e;">Almacenamiento</strong>
+<p style="margin: 8px 0 0 0;">Puede guardarse dentro de una variable.</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-top: 5px solid #3B82F6; padding: 18px; border-radius: 8px;"><strong style="color: #1d4ed8;">Operaciones</strong>
+<p style="margin: 8px 0 0 0;">Puede leerse, compararse o modificarse.</p>
+</div>
+</div>
+</section>
+<!-- 2.2 DATOS NUMÉRICOS -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">2.2 Datos numéricos</h3>
+<p>Los datos numéricos representan cantidades y permiten realizar operaciones matemáticas. Se utilizan en situaciones como registrar edades, precios, cantidades, distancias, promedios o porcentajes.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 18px; margin: 22px 0;">
+<div style="flex: 1 1 300px; background: #EFF6FF; border: 1px solid #BFDBFE; padding: 22px; border-radius: 9px;">
+<h4 style="color: #1d4ed8; margin: 0 0 12px 0; font-size: 20px;">Números enteros</h4>
+<p>Representan valores sin parte decimal.</p>
+<div style="background: #FFFFFF; padding: 14px 16px; border-radius: 7px; margin-bottom: 14px;"><strong>Ejemplos:</strong> 10, 25, 0, -5, 1500</div>
+<ul style="margin: 0; padding-left: 22px;">
+<li style="margin-bottom: 7px;">Cantidad de estudiantes.</li>
+<li style="margin-bottom: 7px;">Número de productos.</li>
+<li style="margin-bottom: 7px;">Edad.</li>
+<li>Número de solicitudes.</li>
+</ul>
+</div>
+<div style="flex: 1 1 300px; background: #ECFDF5; border: 1px solid #A7F3D0; padding: 22px; border-radius: 9px;">
+<h4 style="color: #047857; margin: 0 0 12px 0; font-size: 20px;">Números decimales</h4>
+<p>Permiten representar valores que contienen una parte fraccionaria.</p>
+<div style="background: #FFFFFF; padding: 14px 16px; border-radius: 7px; margin-bottom: 14px;"><strong>Ejemplos:</strong> 10.5, 25.75, 3.14, 99.99</div>
+<ul style="margin: 0; padding-left: 22px;">
+<li style="margin-bottom: 7px;">Precios.</li>
+<li style="margin-bottom: 7px;">Promedios.</li>
+<li style="margin-bottom: 7px;">Temperaturas.</li>
+<li>Distancias y pesos.</li>
+</ul>
+</div>
+</div>
+<h4 style="color: #1f2937; margin: 22px 0 14px 0; font-size: 20px;">Operaciones con datos numéricos</h4>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px;"><span style="background: #EFF6FF; color: #1d4ed8; padding: 8px 14px; border-radius: 20px; font-weight: 600;">Suma</span> <span style="background: #ECFDF5; color: #047857; padding: 8px 14px; border-radius: 20px; font-weight: 600;">Resta</span> <span style="background: #FFFBEB; color: #92400e; padding: 8px 14px; border-radius: 20px; font-weight: 600;">Multiplicación</span> <span style="background: #EFF6FF; color: #1d4ed8; padding: 8px 14px; border-radius: 20px; font-weight: 600;">División</span> <span style="background: #ECFDF5; color: #047857; padding: 8px 14px; border-radius: 20px; font-weight: 600;">Comparación</span></div>
+<div style="background: #F9F9FB; border: 1px solid #E5E7EB; padding: 22px 24px; border-radius: 9px;">
+<h4 style="color: #3b82f6; margin: 0 0 12px 0;">Ejemplo: cálculo de una compra</h4>
+<p style="margin: 0 0 6px 0;"><strong>Precio:</strong> 10</p>
+<p style="margin: 0 0 6px 0;"><strong>Cantidad:</strong> 3</p>
+<p style="margin: 0;"><strong>Total:</strong> 30</p>
+</div>
+</section>
+<!-- 2.3 CARÁCTER Y TEXTO -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">2.3 Datos de tipo carácter y texto</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 18px; margin: 22px 0;">
+<div style="flex: 1 1 300px; background: #EFF6FF; border: 1px solid #BFDBFE; padding: 22px; border-radius: 9px;">
+<h4 style="color: #1d4ed8; margin: 0 0 12px 0; font-size: 20px;">Carácter</h4>
+<p>Un carácter representa un único símbolo.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0;"><span style="background: #FFFFFF; padding: 8px 13px; border-radius: 6px; font-weight: bold;">A</span> <span style="background: #FFFFFF; padding: 8px 13px; border-radius: 6px; font-weight: bold;">B</span> <span style="background: #FFFFFF; padding: 8px 13px; border-radius: 6px; font-weight: bold;">7</span> <span style="background: #FFFFFF; padding: 8px 13px; border-radius: 6px; font-weight: bold;">#</span> <span style="background: #FFFFFF; padding: 8px 13px; border-radius: 6px; font-weight: bold;">@</span></div>
+<p style="margin: 0;">Puede utilizarse para representar iniciales, categorías, opciones, códigos o clasificaciones.</p>
+</div>
+<div style="flex: 1 1 300px; background: #ECFDF5; border: 1px solid #A7F3D0; padding: 22px; border-radius: 9px;">
+<h4 style="color: #047857; margin: 0 0 12px 0; font-size: 20px;">Texto</h4>
+<p>Un texto representa una secuencia de caracteres.</p>
+<div style="background: #FFFFFF; padding: 14px 16px; border-radius: 7px; margin: 16px 0;">
+<p style="margin: 0 0 5px 0;">Carlos</p>
+<p style="margin: 0 0 5px 0;">Desarrollo de Software</p>
+<p style="margin: 0;">EST-2026-001</p>
+</div>
+<p style="margin: 0;">Se utiliza para nombres, direcciones, correos electrónicos, descripciones, códigos y mensajes.</p>
+</div>
+</div>
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; border-left: 5px solid #FBBF24; padding: 18px 22px; border-radius: 8px; margin-bottom: 22px;">
+<p style="margin: 0;">Aunque un texto pueda contener números, estos no necesariamente representan cantidades. Por ejemplo, <strong>EST-2026-025</strong> funciona como un identificador y no como un valor destinado a operaciones matemáticas.</p>
+</div>
+<div style="overflow-x: auto;">
+<table style="width: 100%; border-collapse: collapse; min-width: 600px;">
+<thead>
+<tr style="background: #3B82F6; color: #ffffff;">
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Tipo</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Representación</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Ejemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Carácter</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Un solo símbolo.</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">A</td>
+</tr>
+<tr style="background: #F9F9FB;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Texto</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Una secuencia de caracteres.</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Andrea</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- 2.4 BOOLEANOS -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">2.4 Datos lógicos o booleanos</h3>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; border-left: 6px solid #10B981; padding: 22px 26px; border-radius: 9px; margin-bottom: 22px;">
+<p style="margin: 0; font-size: 18px;">Los <strong>datos lógicos o booleanos</strong> representan únicamente dos posibles estados.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; margin: 22px 0;">
+<div style="flex: 1 1 260px; background: #ECFDF5; border: 1px solid #A7F3D0; padding: 22px; border-radius: 9px; text-align: center;">
+<div style="font-size: 32px; margin-bottom: 8px;">✓</div>
+<strong style="color: #047857; font-size: 20px;"> Verdadero </strong></div>
+<div style="flex: 1 1 260px; background: #F9F9FB; border: 1px solid #D1D5DB; padding: 22px; border-radius: 9px; text-align: center;">
+<div style="font-size: 32px; margin-bottom: 8px;">×</div>
+<strong style="color: #1f2937; font-size: 20px;"> Falso </strong></div>
+</div>
+<p>También pueden interpretarse mediante situaciones equivalentes como:</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 20px;">
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 18px; border-radius: 8px;"><strong style="color: #1d4ed8;">Sí / No</strong></div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 18px; border-radius: 8px;"><strong style="color: #047857;">Activo / Inactivo</strong></div>
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; padding: 18px; border-radius: 8px;"><strong style="color: #92400e;">Disponible / No disponible</strong></div>
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 18px; border-radius: 8px;"><strong style="color: #1d4ed8;">Aprobado / No aprobado</strong></div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; padding: 22px 24px; border-radius: 9px; margin-top: 22px;">
+<h4 style="color: #10b981; margin: 0 0 12px 0;">Ejemplo</h4>
+<p style="margin: 0 0 6px 0;"><strong>Activo:</strong> Verdadero</p>
+<p style="margin: 0 0 6px 0;"><strong>Disponible:</strong> Falso</p>
+<p style="margin: 0;"><strong>Aprobado:</strong> Verdadero</p>
+</div>
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; padding: 20px 24px; border-radius: 9px; margin-top: 20px;">
+<p style="margin: 0;">Los valores booleanos son especialmente útiles para representar condiciones y apoyar la toma de decisiones dentro de los programas.</p>
+</div>
+</section>
+<!-- 2.5 COMPARACIÓN -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">2.5 Comparación de los principales datos simples</h3>
+<div style="overflow-x: auto;">
+<table style="width: 100%; border-collapse: collapse; min-width: 700px;">
+<thead>
+<tr style="background: #3B82F6; color: #ffffff;">
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Tipo de dato</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Qué representa</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Ejemplo</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Aplicación</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Entero</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Número sin decimales.</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">25</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Edad.</td>
+</tr>
+<tr style="background: #F9F9FB;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Decimal</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Número con parte decimal.</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">25.50</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Precio.</td>
+</tr>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Carácter</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Un símbolo.</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">A</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Categoría.</td>
+</tr>
+<tr style="background: #F9F9FB;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Texto</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Secuencia de caracteres.</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Carlos</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Nombre.</td>
+</tr>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Booleano</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Estado lógico.</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Verdadero</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Disponibilidad.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- 2.6 CARACTERÍSTICAS -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">2.6 Características de los datos simples</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px;">
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 20px; border-radius: 9px;"><strong style="color: #1d4ed8;">Representan valores individuales</strong>
+<p style="margin: 8px 0 0 0;">Cada dato corresponde a una unidad específica de información.</p>
+</div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 20px; border-radius: 9px;"><strong style="color: #047857;">Poseen un tipo</strong>
+<p style="margin: 8px 0 0 0;">El tipo determina qué información puede almacenar y qué operaciones admite.</p>
+</div>
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; padding: 20px; border-radius: 9px;"><strong style="color: #92400e;">Pueden almacenarse</strong>
+<p style="margin: 8px 0 0 0;">Los programas pueden guardar estos valores dentro de variables.</p>
+</div>
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 20px; border-radius: 9px;"><strong style="color: #1d4ed8;">Pueden cambiar</strong>
+<p style="margin: 8px 0 0 0;">El valor almacenado puede modificarse durante la ejecución del programa.</p>
+</div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 20px; border-radius: 9px;"><strong style="color: #047857;">Pueden compararse</strong>
+<p style="margin: 8px 0 0 0;">Permiten evaluar relaciones y condiciones.</p>
+</div>
+</div>
+</section>
+<!-- 2.7 APLICACIONES -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">2.7 Aplicaciones básicas</h3>
+<p>Los datos simples se utilizan prácticamente en todos los sistemas informáticos para representar características individuales.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin-top: 22px;">
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-top: 5px solid #3B82F6; padding: 20px; border-radius: 9px;">
+<h4 style="color: #1d4ed8; margin: 0 0 12px 0;">Sistema académico</h4>
+<p style="margin: 0 0 5px 0;">Nombre: María</p>
+<p style="margin: 0 0 5px 0;">Calificación: 8.5</p>
+<p style="margin: 0;">Aprobado: Verdadero</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-top: 5px solid #10B981; padding: 20px; border-radius: 9px;">
+<h4 style="color: #047857; margin: 0 0 12px 0;">Sistema de inventario</h4>
+<p style="margin: 0 0 5px 0;">Producto: Mouse</p>
+<p style="margin: 0 0 5px 0;">Precio: 15.99</p>
+<p style="margin: 0 0 5px 0;">Cantidad: 20</p>
+<p style="margin: 0;">Disponible: Verdadero</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-top: 5px solid #FBBF24; padding: 20px; border-radius: 9px;">
+<h4 style="color: #92400e; margin: 0 0 12px 0;">Sistema de acceso</h4>
+<p style="margin: 0 0 5px 0;">Usuario: carlos25</p>
+<p style="margin: 0 0 5px 0;">Intentos: 2</p>
+<p style="margin: 0;">Acceso autorizado: Falso</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-top: 5px solid #3B82F6; padding: 20px; border-radius: 9px;">
+<h4 style="color: #1d4ed8; margin: 0 0 12px 0;">Aplicación de transporte</h4>
+<p style="margin: 0 0 5px 0;">Distancia: 12.5 km</p>
+<p style="margin: 0 0 5px 0;">Tiempo estimado: 25 minutos</p>
+<p style="margin: 0;">Viaje activo: Verdadero</p>
+</div>
+</div>
+</section>
+<!-- 2.8 SELECCIÓN -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">2.8 Selección del tipo de dato adecuado</h3>
+<p>Seleccionar correctamente el tipo de dato permite representar la información de manera coherente y facilita su procesamiento posterior.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: stretch; gap: 14px; margin: 24px 0;">
+<div style="flex: 1 1 230px; background: #EFF6FF; border: 1px solid #BFDBFE; padding: 20px; border-radius: 9px; text-align: center;"><strong style="color: #1d4ed8;">Información</strong>
+<p style="margin: 8px 0 0 0;">¿Qué se desea representar?</p>
+</div>
+<div style="display: flex; align-items: center; justify-content: center; color: #3b82f6; font-size: 28px; font-weight: bold;">→</div>
+<div style="flex: 1 1 230px; background: #ECFDF5; border: 1px solid #A7F3D0; padding: 20px; border-radius: 9px; text-align: center;"><strong style="color: #047857;">Tipo de dato</strong>
+<p style="margin: 8px 0 0 0;">Entero, decimal, carácter, texto o booleano.</p>
+</div>
+<div style="display: flex; align-items: center; justify-content: center; color: #3b82f6; font-size: 28px; font-weight: bold;">→</div>
+<div style="flex: 1 1 230px; background: #FFFBEB; border: 1px solid #FDE68A; padding: 20px; border-radius: 9px; text-align: center;"><strong style="color: #92400e;">Operaciones</strong>
+<p style="margin: 8px 0 0 0;">Procesar, comparar, calcular o mostrar.</p>
+</div>
+</div>
+<div style="overflow-x: auto;">
+<table style="width: 100%; border-collapse: collapse; min-width: 700px;">
+<thead>
+<tr style="background: #3B82F6; color: #ffffff;">
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Información</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Tipo adecuado</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Operaciones posibles</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Edad</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Número entero</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Comparar, sumar o calcular.</td>
+</tr>
+<tr style="background: #F9F9FB;">
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Precio</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Número decimal</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Sumar, multiplicar o calcular descuentos.</td>
+</tr>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Nombre</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Texto</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Mostrar, comparar o buscar.</td>
+</tr>
+<tr style="background: #F9F9FB;">
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Disponible</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Booleano</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Evaluar una condición.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- 2.9 DATOS SIMPLES A COMPUESTOS -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">2.9 De los datos simples a las estructuras compuestas</h3>
+<p>Los datos simples pueden utilizarse de forma individual, pero también pueden combinarse para representar información más completa.</p>
+<div style="background: #F9F9FB; border: 1px solid #E5E7EB; padding: 22px 24px; border-radius: 9px; margin: 22px 0;">
+<h4 style="color: #1f2937; margin: 0 0 14px 0;">Ejemplo: información de una persona</h4>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px;">
+<div style="background: #EFF6FF; padding: 16px; border-radius: 8px;"><strong style="color: #1d4ed8;">Nombre</strong>
+<p style="margin: 7px 0 0 0;">Carlos</p>
+<small>Texto</small></div>
+<div style="background: #ECFDF5; padding: 16px; border-radius: 8px;"><strong style="color: #047857;">Edad</strong>
+<p style="margin: 7px 0 0 0;">25</p>
+<small>Número entero</small></div>
+<div style="background: #FFFBEB; padding: 16px; border-radius: 8px;"><strong style="color: #92400e;">Promedio</strong>
+<p style="margin: 7px 0 0 0;">8.7</p>
+<small>Número decimal</small></div>
+<div style="background: #EFF6FF; padding: 16px; border-radius: 8px;"><strong style="color: #1d4ed8;">Activo</strong>
+<p style="margin: 7px 0 0 0;">Verdadero</p>
+<small>Booleano</small></div>
+</div>
+</div>
+<div style="background: #ECFDF5; border-left: 5px solid #10B981; padding: 18px 22px; border-radius: 8px;">
+<p style="margin: 0;">Cuando diferentes datos simples se agrupan para representar una misma entidad, comienzan a formar una estructura de datos compuesta.</p>
+</div>
+</section>
+<!-- CIERRE -->
+<div style="background: #1F2937; color: #ffffff; padding: 26px 30px; border-radius: 10px; margin-top: 30px;">
+<h3 style="margin: 0 0 12px 0; color: #fbbf24; font-size: 22px;">Síntesis</h3>
+<p style="margin: 0 0 10px 0;">Un <strong>dato simple</strong> representa un único valor dentro de un programa.</p>
+<p style="margin: 0 0 10px 0;">Los <strong>datos numéricos</strong> permiten representar cantidades y realizar operaciones matemáticas, mientras que los <strong>caracteres</strong> y los <strong>textos</strong> permiten almacenar símbolos y secuencias de caracteres.</p>
+<p style="margin: 0 0 10px 0;">Los <strong>datos booleanos</strong> representan dos posibles estados y son especialmente útiles para evaluar condiciones dentro de un sistema.</p>
+<p style="margin: 0;">Los datos simples constituyen los componentes básicos a partir de los cuales pueden construirse posteriormente estructuras de datos compuestas.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</article>
+</div></main><div class="nav-buttons">
+<a href="../html/1-conceptos-basicos-de-datos-y-estructuras-de-dato.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/3-introduccion-a-las-estructuras-de-datos-compuest.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+</div>
+<footer id="siteFooter"><div id="siteFooterContent"> <div id="packageLicense" class="cc"> <p> <span class="license-label">Licencia: </span><a href="https://creativecommons.org/licenses/by/4.0/" class="license">Creative Commons: Reconocimiento 4.0</a></p>
+</div>
+</div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>

@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page-msqpj2rd-t4r6ebnml">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.3">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="license" type="text/html" href="https://creativecommons.org/licenses/by/4.0/">
+<title>5.	Selección y aplicación de estructuras simples y compuestas | 2. Estructuras de Datos Simples y Compuestas</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script>window.exeXapi={"odeId":"","packageTitle":"2. Estructuras de Datos Simples y Compuestas","language":"es"};</script><script src="../libs/xapi/exe_xapi.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><link rel="stylesheet" href="../theme/style.css">
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#page-msqpj2rd-t4r6ebnml" id="skipNav">Skip to content</a> <nav id="siteNav">
+<ul>
+<li> <a href="../index.html" class="main-node no-ch">Inicio</a>
+</li>
+<li> <a href="../html/1-conceptos-basicos-de-datos-y-estructuras-de-dato.html" class="no-ch">1. Conceptos básicos de datos y estructuras de datos</a>
+</li>
+<li> <a href="../html/2-estructuras-de-datos-simples.html" class="no-ch">2. Estructuras de datos simples</a>
+</li>
+<li> <a href="../html/3-introduccion-a-las-estructuras-de-datos-compuest.html" class="no-ch">3. Introducción a las estructuras de datos compuestas</a>
+</li>
+<li> <a href="../html/4-arreglos-y-registros-como-estructuras-compuestas.html" class="no-ch">4. Arreglos y registros como estructuras compuestas</a>
+</li>
+<li class="active"> <a href="../html/5-seleccion-y-aplicacion-de-estructuras-simples-y-.html" class="active no-ch">5.	Selección y aplicación de estructuras simples y compuestas</a>
+</li>
+<li> <a href="../html/repasando-estructuras-de-datos-simples-y-compuesta.html" class="no-ch">Repasando: Estructuras de Datos Simples y Compuestas</a>
+</li>
+</ul>
+</nav><main id="page-msqpj2rd-t4r6ebnml" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">2. Estructuras de Datos Simples y Compuestas</p></div>
+<div class="page-header"><h1 class="page-title">5.	Selección y aplicación de estructuras simples y compuestas</h1></div>
+</header><div id="page-content-page-msqpj2rd-t4r6ebnml" class="page-content">
+<article id="block-msqqzzeh-d3cvuuiy1" class="box">
+<header class="box-head no-icon">
+<h1 class="box-title">Contenido</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1786578984950-burheorw3" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1786578984950-burheorw3&quot;}">
+<div class="exe-text-template">
+    <div style="font-family: Arial, Helvetica, sans-serif; color: #1f2937; line-height: 1.65; max-width: 1200px; margin: 0 auto;"><!-- ENCABEZADO PRINCIPAL -->
+<div style="background: #3B82F6; color: #ffffff; padding: 26px 30px; border-radius: 10px; margin-bottom: 24px;">
+<div style="display: inline-block; background: #FBBF24; color: #1f2937; padding: 5px 12px; border-radius: 20px; font-size: 14px; font-weight: bold; margin-bottom: 12px;">Estructuras de datos simples y compuestas</div>
+<h2 style="margin: 0 0 10px 0; color: #ffffff; font-size: 29px; font-weight: 600;">Selección y aplicación de estructuras simples y compuestas</h2>
+<p style="margin: 0; color: #ffffff; font-size: 17px;">Analizar el tipo, cantidad y organización de la información para seleccionar entre datos simples, arreglos y registros según las necesidades de un sistema informático.</p>
+</div>
+<!-- INTRODUCCIÓN -->
+<div style="background: #F9F9FB; border: 1px solid #E5E7EB; border-left: 6px solid #10B981; padding: 20px 24px; border-radius: 8px; margin-bottom: 30px;">
+<h3 style="color: #1f2937; margin: 0 0 12px 0; font-size: 22px;">Introducción</h3>
+<p style="margin: 0 0 12px 0;">Seleccionar una estructura de datos adecuada es una decisión importante dentro del desarrollo de software. No toda información debe almacenarse de la misma manera y no todos los problemas requieren estructuras complejas.</p>
+<p style="margin: 0 0 12px 0;">En algunos casos, un dato simple es suficiente para representar una característica individual. En otros, es necesario utilizar arreglos para organizar múltiples valores similares o registros para agrupar diferentes características relacionadas con una misma entidad.</p>
+<p style="margin: 0;">La selección depende principalmente del tipo de información, la cantidad de datos, la forma en que deben organizarse y las operaciones que se realizarán posteriormente.</p>
+</div>
+<!-- 5.1 CRITERIOS -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">5.1 Criterios para seleccionar una estructura de datos</h3>
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; border-left: 6px solid #3B82F6; padding: 22px 26px; border-radius: 9px; margin-bottom: 22px;">
+<p style="margin: 0; font-size: 18px;">La estructura debe seleccionarse de acuerdo con las necesidades concretas del problema y con la forma en que se utilizará la información.</p>
+</div>
+<p>Antes de elegir una estructura conviene responder varias preguntas:</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin-top: 22px;">
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 20px; border-radius: 9px;"><strong style="color: #1d4ed8;">Cantidad</strong>
+<p style="margin: 8px 0 0 0;">¿Cuántos datos deben almacenarse?</p>
+</div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 20px; border-radius: 9px;"><strong style="color: #047857;">Tipo</strong>
+<p style="margin: 8px 0 0 0;">¿Los datos son del mismo tipo o de tipos diferentes?</p>
+</div>
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; padding: 20px; border-radius: 9px;"><strong style="color: #92400e;">Relación</strong>
+<p style="margin: 8px 0 0 0;">¿Representan valores independientes o una misma entidad?</p>
+</div>
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 20px; border-radius: 9px;"><strong style="color: #1d4ed8;">Acceso</strong>
+<p style="margin: 8px 0 0 0;">¿Se necesita consultar un dato específico con frecuencia?</p>
+</div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 20px; border-radius: 9px;"><strong style="color: #047857;">Orden</strong>
+<p style="margin: 8px 0 0 0;">¿Los elementos necesitan mantener una organización determinada?</p>
+</div>
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; padding: 20px; border-radius: 9px;"><strong style="color: #92400e;">Operaciones</strong>
+<p style="margin: 8px 0 0 0;">¿Se realizarán búsquedas, recorridos o modificaciones?</p>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: stretch; gap: 14px; margin-top: 24px;">
+<div style="flex: 1 1 200px; background: #EFF6FF; border: 1px solid #BFDBFE; padding: 18px; border-radius: 9px; text-align: center;"><strong style="color: #1d4ed8;">Necesidad</strong></div>
+<div style="display: flex; align-items: center; justify-content: center; color: #3b82f6; font-size: 25px; font-weight: bold;">→</div>
+<div style="flex: 1 1 200px; background: #ECFDF5; border: 1px solid #A7F3D0; padding: 18px; border-radius: 9px; text-align: center;"><strong style="color: #047857;">Características</strong></div>
+<div style="display: flex; align-items: center; justify-content: center; color: #3b82f6; font-size: 25px; font-weight: bold;">→</div>
+<div style="flex: 1 1 200px; background: #FFFBEB; border: 1px solid #FDE68A; padding: 18px; border-radius: 9px; text-align: center;"><strong style="color: #92400e;">Organización</strong></div>
+<div style="display: flex; align-items: center; justify-content: center; color: #3b82f6; font-size: 25px; font-weight: bold;">→</div>
+<div style="flex: 1 1 200px; background: #EFF6FF; border: 1px solid #BFDBFE; padding: 18px; border-radius: 9px; text-align: center;"><strong style="color: #1d4ed8;">Estructura adecuada</strong></div>
+</div>
+</section>
+<!-- 5.2 TIPO DE INFORMACIÓN -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">5.2 Tipo de información a almacenar</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px;">
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 22px; border-radius: 9px;">
+<h4 style="color: #1d4ed8; margin: 0 0 12px 0;">Un valor individual</h4>
+<p>Puede utilizarse un dato simple.</p>
+<p style="margin: 0 0 5px 0;"><strong>Edad:</strong> 25</p>
+<p style="margin: 0 0 5px 0;"><strong>Precio:</strong> 18.50</p>
+<p style="margin: 0;"><strong>Activo:</strong> Verdadero</p>
+</div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 22px; border-radius: 9px;">
+<h4 style="color: #047857; margin: 0 0 12px 0;">Varios valores similares</h4>
+<p>Puede resultar adecuado utilizar un arreglo.</p>
+<div style="background: #FFFFFF; padding: 14px 16px; border-radius: 7px;"><strong>Calificaciones:</strong><br />8.5, 9.0, 7.8, 8.9, 9.2</div>
+</div>
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; padding: 22px; border-radius: 9px;">
+<h4 style="color: #92400e; margin: 0 0 12px 0;">Varias características</h4>
+<p>Puede utilizarse un registro.</p>
+<p style="margin: 0 0 5px 0;">Código: PRD-001</p>
+<p style="margin: 0 0 5px 0;">Nombre: Teclado</p>
+<p style="margin: 0 0 5px 0;">Precio: 25.50</p>
+<p style="margin: 0;">Disponible: Verdadero</p>
+</div>
+</div>
+</section>
+<!-- 5.3 CANTIDAD -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">5.3 Cantidad de información a almacenar</h3>
+<p>La cantidad de datos influye directamente en la conveniencia de utilizar una estructura simple o compuesta.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 18px; margin-top: 22px;">
+<div style="flex: 1 1 280px; background: #EFF6FF; border: 1px solid #BFDBFE; padding: 22px; border-radius: 9px;">
+<h4 style="color: #1d4ed8; margin: 0 0 12px 0;">Pocos datos independientes</h4>
+<p style="margin: 0 0 5px 0;">Temperatura actual: 28.5</p>
+<p style="margin: 0 0 5px 0;">Hora: 10:30</p>
+<p style="margin: 0;">Estado: Activo</p>
+</div>
+<div style="flex: 1 1 280px; background: #ECFDF5; border: 1px solid #A7F3D0; padding: 22px; border-radius: 9px;">
+<h4 style="color: #047857; margin: 0 0 12px 0;">Muchos valores similares</h4>
+<p style="margin: 0;">Un arreglo evita administrar gran cantidad de datos separados cuando todos representan la misma clase de información.</p>
+</div>
+<div style="flex: 1 1 280px; background: #FFFBEB; border: 1px solid #FDE68A; padding: 22px; border-radius: 9px;">
+<h4 style="color: #92400e; margin: 0 0 12px 0;">Muchas entidades</h4>
+<p style="margin: 0;">Cada persona, producto, vehículo o transacción puede representarse mediante un registro uniforme.</p>
+</div>
+</div>
+</section>
+<!-- 5.4 ORGANIZACIÓN -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">5.4 Organización de la información</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px;">
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 22px; border-radius: 9px;">
+<h4 style="color: #1d4ed8; margin: 0 0 12px 0;">Organización individual</h4>
+<p style="margin: 0;"><strong>Número de intentos:</strong> 3</p>
+</div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 22px; border-radius: 9px;">
+<h4 style="color: #047857; margin: 0 0 12px 0;">Organización por posiciones</h4>
+<p style="margin: 0;">28.5, 29.0, 30.2, 29.5, 28.7, 27.9, 28.1</p>
+</div>
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; padding: 22px; border-radius: 9px;">
+<h4 style="color: #92400e; margin: 0 0 12px 0;">Organización mediante campos</h4>
+<p style="margin: 0 0 5px 0;">Identificación: CL-025</p>
+<p style="margin: 0 0 5px 0;">Nombre: Marta López</p>
+<p style="margin: 0 0 5px 0;">Saldo: 150.75</p>
+<p style="margin: 0;">Activo: Verdadero</p>
+</div>
+</div>
+</section>
+<!-- 5.5 ACCESO -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">5.5 Facilidad de acceso a los datos</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px;">
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 22px; border-radius: 9px;">
+<h4 style="color: #1d4ed8; margin: 0 0 12px 0;">Dato simple</h4>
+<p style="margin: 0;">Acceso directo:<br /><strong>Precio → 25.50</strong></p>
+</div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 22px; border-radius: 9px;">
+<h4 style="color: #047857; margin: 0 0 12px 0;">Arreglo</h4>
+<p style="margin: 0;">Acceso mediante índice:<br /><strong>Índice 2 → 7.8</strong></p>
+</div>
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; padding: 22px; border-radius: 9px;">
+<h4 style="color: #92400e; margin: 0 0 12px 0;">Registro</h4>
+<p style="margin: 0;">Acceso mediante campo:<br /><strong>Precio → 180.00</strong></p>
+</div>
+</div>
+</section>
+<!-- 5.6 OPERACIONES -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">5.6 Operaciones que se realizarán sobre los datos</h3>
+<p>También debe analizarse qué acciones necesitará realizar el sistema sobre la información.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin-top: 22px;">
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 18px; border-radius: 8px;"><strong style="color: #1d4ed8;">Consultar</strong></div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 18px; border-radius: 8px;"><strong style="color: #047857;">Buscar</strong></div>
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; padding: 18px; border-radius: 8px;"><strong style="color: #92400e;">Comparar</strong></div>
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 18px; border-radius: 8px;"><strong style="color: #1d4ed8;">Modificar</strong></div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 18px; border-radius: 8px;"><strong style="color: #047857;">Recorrer</strong></div>
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; padding: 18px; border-radius: 8px;"><strong style="color: #92400e;">Calcular</strong></div>
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 18px; border-radius: 8px;"><strong style="color: #1d4ed8;">Agregar</strong></div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 18px; border-radius: 8px;"><strong style="color: #047857;">Eliminar</strong></div>
+</div>
+<div style="background: #ECFDF5; border-left: 5px solid #10B981; padding: 18px 22px; border-radius: 8px; margin-top: 22px;">
+<p style="margin: 0;">La estructura seleccionada debe facilitar las operaciones que se realizarán con mayor frecuencia.</p>
+</div>
+</section>
+<!-- 5.7 COMPARACIÓN -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">5.7 Comparación entre datos simples, arreglos y registros</h3>
+<div style="overflow-x: auto;">
+<table style="width: 100%; border-collapse: collapse; min-width: 800px;">
+<thead>
+<tr style="background: #3B82F6; color: #ffffff;">
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Característica</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Dato simple</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Arreglo</th>
+<th style="padding: 13px; border: 1px solid #2563EB; text-align: left;">Registro</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Cantidad de valores</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Uno</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Varios</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Varios</td>
+</tr>
+<tr style="background: #F9F9FB;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Tipo de información</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Valor individual</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Valores similares</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Características relacionadas</td>
+</tr>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Tipos de datos</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Un tipo</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Generalmente un mismo tipo</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Puede combinar varios tipos</td>
+</tr>
+<tr style="background: #F9F9FB;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Organización</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Individual</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Posiciones o índices</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Campos</td>
+</tr>
+<tr style="background: #FFFFFF;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Representación</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Una característica</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Una colección</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Una entidad</td>
+</tr>
+<tr style="background: #F9F9FB;">
+<td style="padding: 13px; border: 1px solid #D1D5DB; font-weight: 600;">Ejemplo</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Edad</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Calificaciones</td>
+<td style="padding: 13px; border: 1px solid #D1D5DB;">Estudiante</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin-top: 22px;">
+<div style="background: #EFF6FF; padding: 20px; border-radius: 9px; text-align: center;"><strong style="color: #1d4ed8;">Dato simple</strong>
+<p style="margin: 8px 0 0 0;">Un valor</p>
+</div>
+<div style="background: #ECFDF5; padding: 20px; border-radius: 9px; text-align: center;"><strong style="color: #047857;">Arreglo</strong>
+<p style="margin: 8px 0 0 0;">Varios valores similares</p>
+</div>
+<div style="background: #FFFBEB; padding: 20px; border-radius: 9px; text-align: center;"><strong style="color: #92400e;">Registro</strong>
+<p style="margin: 8px 0 0 0;">Varias características de una entidad</p>
+</div>
+</div>
+</section>
+<!-- 5.8 SELECCIÓN POR PREGUNTAS -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">5.8 Selección mediante preguntas básicas</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px;">
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 22px; border-radius: 9px;">
+<div style="display: inline-block; background: #3B82F6; color: #ffffff; padding: 5px 12px; border-radius: 20px; font-weight: bold; margin-bottom: 12px;">Pregunta 1</div>
+<h4 style="color: #1d4ed8; margin: 0 0 10px 0;">¿Se necesita almacenar un único valor?</h4>
+<p style="margin: 0;">Puede utilizarse un <strong>dato simple</strong>.</p>
+</div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 22px; border-radius: 9px;">
+<div style="display: inline-block; background: #10B981; color: #ffffff; padding: 5px 12px; border-radius: 20px; font-weight: bold; margin-bottom: 12px;">Pregunta 2</div>
+<h4 style="color: #047857; margin: 0 0 10px 0;">¿Se necesitan varios valores similares?</h4>
+<p style="margin: 0;">Puede utilizarse un <strong>arreglo</strong>.</p>
+</div>
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; padding: 22px; border-radius: 9px;">
+<div style="display: inline-block; background: #FBBF24; color: #1f2937; padding: 5px 12px; border-radius: 20px; font-weight: bold; margin-bottom: 12px;">Pregunta 3</div>
+<h4 style="color: #92400e; margin: 0 0 10px 0;">¿Se necesitan diferentes características de una entidad?</h4>
+<p style="margin: 0;">Puede utilizarse un <strong>registro</strong>.</p>
+</div>
+</div>
+</section>
+<!-- 5.9 CASO TEMPERATURA -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">5.9 Caso 1. Sistema de control de temperatura</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 18px;">
+<div style="flex: 1 1 300px; background: #EFF6FF; border: 1px solid #BFDBFE; padding: 22px; border-radius: 9px;">
+<h4 style="color: #1d4ed8; margin: 0 0 12px 0;">Temperatura actual</h4>
+<p style="font-size: 18px;"><strong>26.5</strong></p>
+<p style="margin: 0;"><strong>Selección:</strong> dato simple.</p>
+</div>
+<div style="flex: 1 1 300px; background: #ECFDF5; border: 1px solid #A7F3D0; padding: 22px; border-radius: 9px;">
+<h4 style="color: #047857; margin: 0 0 12px 0;">Temperaturas de 24 horas</h4>
+<p>26.5, 26.8, 27.0, 27.2, 26.9, 26.7...</p>
+<p style="margin: 0;"><strong>Selección:</strong> arreglo.</p>
+</div>
+</div>
+<div style="background: #FFFBEB; border-left: 5px solid #FBBF24; padding: 18px 22px; border-radius: 8px; margin-top: 20px;">
+<p style="margin: 0;">La estructura adecuada puede cambiar cuando cambian los requisitos del problema.</p>
+</div>
+</section>
+<!-- 5.10 CASO ACADÉMICO -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">5.10 Caso 2. Sistema académico</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px;">
+<div style="background: #EFF6FF; padding: 22px; border-radius: 9px;"><strong style="color: #1d4ed8;">Dato simple</strong>
+<p style="margin: 10px 0 0 0;">Promedio: 8.7</p>
+</div>
+<div style="background: #ECFDF5; padding: 22px; border-radius: 9px;"><strong style="color: #047857;">Arreglo</strong>
+<p style="margin: 10px 0 0 0;">8.0, 8.5, 9.0, 7.8, 8.7</p>
+</div>
+<div style="background: #FFFBEB; padding: 22px; border-radius: 9px;"><strong style="color: #92400e;">Registro</strong>
+<p style="margin: 10px 0 5px 0;">Carné: EST-001</p>
+<p style="margin: 0 0 5px 0;">Nombre: Andrea López</p>
+<p style="margin: 0 0 5px 0;">Promedio: 8.7</p>
+<p style="margin: 0;">Activo: Verdadero</p>
+</div>
+</div>
+</section>
+<!-- 5.11 CASO INVENTARIO -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">5.11 Caso 3. Sistema de inventario</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px;">
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 22px; border-radius: 9px;"><strong style="color: #1d4ed8;">Dato simple</strong>
+<p style="margin: 10px 0 0 0;">Cantidad total: 250</p>
+</div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 22px; border-radius: 9px;"><strong style="color: #047857;">Arreglo</strong>
+<p style="margin: 10px 0 0 0;">Cantidades: 20, 15, 35, 10, 40</p>
+</div>
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; padding: 22px; border-radius: 9px;"><strong style="color: #92400e;">Registro</strong>
+<p style="margin: 10px 0 5px 0;">Código: PRD-025</p>
+<p style="margin: 0 0 5px 0;">Nombre: Mouse inalámbrico</p>
+<p style="margin: 0 0 5px 0;">Precio: 18.50</p>
+<p style="margin: 0 0 5px 0;">Cantidad: 30</p>
+<p style="margin: 0;">Disponible: Verdadero</p>
+</div>
+</div>
+</section>
+<!-- 5.12 CASO TRANSPORTE -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">5.12 Caso 4. Sistema de transporte</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px;">
+<div style="background: #EFF6FF; padding: 22px; border-radius: 9px;"><strong style="color: #1d4ed8;">Dato simple</strong>
+<p style="margin: 10px 0 0 0;">Velocidad actual: 65.5 km/h</p>
+</div>
+<div style="background: #ECFDF5; padding: 22px; border-radius: 9px;"><strong style="color: #047857;">Arreglo</strong>
+<p style="margin: 10px 0 0 0;">60.0, 65.5, 70.2, 68.0, 62.5</p>
+</div>
+<div style="background: #FFFBEB; padding: 22px; border-radius: 9px;"><strong style="color: #92400e;">Registro</strong>
+<p style="margin: 10px 0 5px 0;">Placa: P123456</p>
+<p style="margin: 0 0 5px 0;">Marca: Toyota</p>
+<p style="margin: 0 0 5px 0;">Año: 2024</p>
+<p style="margin: 0 0 5px 0;">Velocidad: 65.5</p>
+<p style="margin: 0;">Disponible: Verdadero</p>
+</div>
+</div>
+</section>
+<!-- 5.13 CASO VENTAS -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">5.13 Caso 5. Sistema de ventas</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px;">
+<div style="background: #EFF6FF; padding: 22px; border-radius: 9px;"><strong style="color: #1d4ed8;">Dato simple</strong>
+<p style="margin: 10px 0 0 0;">Total: 85.50</p>
+</div>
+<div style="background: #ECFDF5; padding: 22px; border-radius: 9px;"><strong style="color: #047857;">Arreglo</strong>
+<p style="margin: 10px 0 0 0;">10.50, 20.00, 15.75, 39.25</p>
+</div>
+<div style="background: #FFFBEB; padding: 22px; border-radius: 9px;"><strong style="color: #92400e;">Registro</strong>
+<p style="margin: 10px 0 5px 0;">Número: V-001</p>
+<p style="margin: 0 0 5px 0;">Fecha: 12/08/2026</p>
+<p style="margin: 0 0 5px 0;">Cliente: Carlos Pérez</p>
+<p style="margin: 0 0 5px 0;">Total: 85.50</p>
+<p style="margin: 0;">Pagada: Verdadero</p>
+</div>
+</div>
+</section>
+<!-- 5.14 ERRORES COMUNES -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">5.14 Errores comunes al seleccionar una estructura</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px;">
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; padding: 22px; border-radius: 9px;"><strong style="color: #92400e;">Demasiados datos independientes</strong>
+<p style="margin: 8px 0 0 0;">Manejar Calificación1, Calificación2, Calificación3 y muchas más dificulta el mantenimiento.</p>
+</div>
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 22px; border-radius: 9px;"><strong style="color: #1d4ed8;">Valores distintos sin contexto</strong>
+<p style="margin: 8px 0 0 0;">Almacenar Carlos, 25, 8.7 y Verdadero sin campos dificulta interpretar qué representa cada dato.</p>
+</div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 22px; border-radius: 9px;"><strong style="color: #047857;">No considerar el acceso</strong>
+<p style="margin: 8px 0 0 0;">La estructura debe facilitar tanto el almacenamiento como la consulta y procesamiento posterior.</p>
+</div>
+</div>
+</section>
+<!-- 5.15 PROCESO -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">5.15 Proceso básico para seleccionar una estructura</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px;">
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 20px; border-radius: 9px;">
+<div style="display: inline-block; background: #3B82F6; color: #ffffff; padding: 5px 11px; border-radius: 20px; font-weight: bold;">1</div>
+<h4 style="color: #1d4ed8; margin: 12px 0 8px 0;">Identificar la información</h4>
+<p style="margin: 0;">Determinar qué datos necesita manejar el sistema.</p>
+</div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 20px; border-radius: 9px;">
+<div style="display: inline-block; background: #10B981; color: #ffffff; padding: 5px 11px; border-radius: 20px; font-weight: bold;">2</div>
+<h4 style="color: #047857; margin: 12px 0 8px 0;">Determinar la cantidad</h4>
+<p style="margin: 0;">Definir si existe un único valor o múltiples valores.</p>
+</div>
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; padding: 20px; border-radius: 9px;">
+<div style="display: inline-block; background: #FBBF24; color: #1f2937; padding: 5px 11px; border-radius: 20px; font-weight: bold;">3</div>
+<h4 style="color: #92400e; margin: 12px 0 8px 0;">Analizar los tipos</h4>
+<p style="margin: 0;">Determinar si los elementos son similares o diferentes.</p>
+</div>
+<div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 20px; border-radius: 9px;">
+<div style="display: inline-block; background: #3B82F6; color: #ffffff; padding: 5px 11px; border-radius: 20px; font-weight: bold;">4</div>
+<h4 style="color: #1d4ed8; margin: 12px 0 8px 0;">Definir la organización</h4>
+<p style="margin: 0;">Identificar si se necesitan posiciones, índices o campos.</p>
+</div>
+<div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 20px; border-radius: 9px;">
+<div style="display: inline-block; background: #10B981; color: #ffffff; padding: 5px 11px; border-radius: 20px; font-weight: bold;">5</div>
+<h4 style="color: #047857; margin: 12px 0 8px 0;">Analizar las operaciones</h4>
+<p style="margin: 0;">Determinar cómo se consultarán y procesarán los datos.</p>
+</div>
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; padding: 20px; border-radius: 9px;">
+<div style="display: inline-block; background: #FBBF24; color: #1f2937; padding: 5px 11px; border-radius: 20px; font-weight: bold;">6</div>
+<h4 style="color: #92400e; margin: 12px 0 8px 0;">Seleccionar la estructura</h4>
+<p style="margin: 0;">Elegir la alternativa que represente mejor la información.</p>
+</div>
+</div>
+<div style="background: #1F2937; color: #ffffff; padding: 20px 24px; border-radius: 9px; margin-top: 22px; text-align: center;"><strong style="color: #fbbf24; font-size: 18px;"> Problema → Datos → Cantidad → Organización → Acceso → Estructura </strong></div>
+</section>
+<!-- 5.16 APLICACIÓN CONJUNTA -->
+<section style="margin-bottom: 34px;">
+<h3 style="color: #1f2937; font-size: 24px; border-bottom: 3px solid #3B82F6; padding-bottom: 9px; margin-bottom: 20px;">5.16 Aplicación conjunta en sistemas informáticos</h3>
+<p>En una aplicación real normalmente se utilizan diferentes estructuras de manera complementaria.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 18px; margin-top: 22px;">
+<div style="flex: 1 1 300px; background: #EFF6FF; border: 1px solid #BFDBFE; padding: 22px; border-radius: 9px;">
+<h4 style="color: #1d4ed8; margin: 0 0 14px 0;">Sistema académico</h4>
+<ul style="margin: 0; padding-left: 22px;">
+<li style="margin-bottom: 7px;">Dato simple: promedio general.</li>
+<li style="margin-bottom: 7px;">Arreglo: varias calificaciones.</li>
+<li>Registro: información de cada estudiante.</li>
+</ul>
+</div>
+<div style="flex: 1 1 300px; background: #ECFDF5; border: 1px solid #A7F3D0; padding: 22px; border-radius: 9px;">
+<h4 style="color: #047857; margin: 0 0 14px 0;">Sistema de inventario</h4>
+<ul style="margin: 0; padding-left: 22px;">
+<li style="margin-bottom: 7px;">Dato simple: total de productos.</li>
+<li style="margin-bottom: 7px;">Arreglo: cantidades o precios.</li>
+<li>Registro: información completa de cada producto.</li>
+</ul>
+</div>
+</div>
+<div style="background: #FFFBEB; border: 1px solid #FDE68A; border-left: 5px solid #FBBF24; padding: 18px 22px; border-radius: 8px; margin-top: 22px;">
+<p style="margin: 0;">El objetivo no consiste únicamente en conocer diferentes estructuras, sino en comprender <strong>qué problema resuelve cada una y cuándo resulta conveniente utilizarla</strong>.</p>
+</div>
+</section>
+<!-- CIERRE -->
+<div style="background: #1F2937; color: #ffffff; padding: 26px 30px; border-radius: 10px; margin-top: 30px;">
+<h3 style="margin: 0 0 12px 0; color: #fbbf24; font-size: 22px;">Síntesis</h3>
+<p style="margin: 0 0 10px 0;">La selección de una estructura de datos depende del <strong>tipo, cantidad y organización</strong> de la información que necesita manejar un sistema.</p>
+<p style="margin: 0 0 10px 0;">Un <strong>dato simple</strong> resulta adecuado para representar un único valor, mientras que un <strong>arreglo</strong> organiza múltiples valores similares y un <strong>registro</strong> agrupa diferentes características relacionadas con una misma entidad.</p>
+<p style="margin: 0 0 10px 0;">También debe considerarse cómo se accederá a la información y qué operaciones se realizarán sobre ella.</p>
+<p style="margin: 0;">En los sistemas informáticos reales, las diferentes estructuras pueden combinarse para mantener la información organizada y facilitar su posterior procesamiento.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</article>
+</div></main><div class="nav-buttons">
+<a href="../html/4-arreglos-y-registros-como-estructuras-compuestas.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/repasando-estructuras-de-datos-simples-y-compuesta.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+</div>
+<footer id="siteFooter"><div id="siteFooterContent"> <div id="packageLicense" class="cc"> <p> <span class="license-label">Licencia: </span><a href="https://creativecommons.org/licenses/by/4.0/" class="license">Creative Commons: Reconocimiento 4.0</a></p>
+</div>
+</div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>
